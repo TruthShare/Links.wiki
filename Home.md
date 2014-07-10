@@ -3,8 +3,7 @@
 
 
 
-![](http://img0.ph.126.net/FjEKdwBjtNVwSSfjuKVKYQ==/1459447754345005557.jpg)
-
+![](https://public.dm2302.livefilestore.com/y2pIc_xI-B3pSxHpmfjnVSXLLNwPuMo9LxjVw5wuTia-5nJ3FfjgxARD9jn89xjijRx9-iG5bL5WgckOKJOTyaL6QdEgXyoPJpGvNs3rl8hMsA/745645.jpg)
 ### 红尘滚滚为谁染，恒古大戏谱金篇。
 ### 送君一支千秋曲，闻者皆了万载愿。
 ### 世事纷争步步迷，洞晓天意择良缘。
