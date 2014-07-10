@@ -1,4 +1,4 @@
-# **[佛法与真相](https://github.com/TruthShare/Links/wiki)**
+# **[送君一支千秋曲](https://github.com/TruthShare/Links/wiki)**
 ### `点右边Pages下面的列表可以查看各个项目`→
 * [**空气是自由的，水是自由的，网络为什么不是？**](https://github.com/TruthShare/Links/wiki/Software)
 * [**佛法经书，一梦万年终靠岸**](https://github.com/TruthShare/Links/wiki/DaFaBook)
