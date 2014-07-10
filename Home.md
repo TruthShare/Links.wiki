@@ -5,6 +5,6 @@
 * [**天音净乐，一曲清音天上来**](https://github.com/TruthShare/Links/wiki/Music)
 * [**翻翻下面的图集，看看我的心路历程吧！**](http://foreverpuri.weebly.com/315321996823395.html)
 * [**经典视频，拨开心中的迷雾**](https://github.com/TruthShare/Links/wiki/TruthVideo)
-* [**历史真相，找回遗失的正见**](https://github.com/TruthShare/Links/wiki/Truthbook)
+* [**真相大曝光，走出谎言的漩涡**](https://github.com/TruthShare/Links/wiki/Truthbook)
 
 ![](https://public.dm2302.livefilestore.com/y2pIc_xI-B3pSxHpmfjnVSXLLNwPuMo9LxjVw5wuTia-5nJ3FfjgxARD9jn89xjijRx9-iG5bL5WgckOKJOTyaL6QdEgXyoPJpGvNs3rl8hMsA/745645.jpg)
