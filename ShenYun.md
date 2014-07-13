@@ -1,5 +1,4 @@
 # **神韵奇观**
-## 神韵之美天上来
 ![神韵2014](https://public.dm1.livefilestore.com/y2pP38mALzrBBrC54aGmuRF3emleE6zN4SCXO6qWYAB63jC_xtOiPQs7nZ5NY0baKayIgHnUDo7d7OdA0W9ZpsvQHBeomv5KfRTSmSPXQkNPZY/22.png)
 ### `君不见神韵之美天上来，倾倒万众第一回！天马奔腾惊日月，如意真理射金辉。唐鼓声击凌云志，阳刚男儿健如飞。江南水袖莲步小，展尽优雅彩云追。`
 ### `君不见此曲只应天上有，人间那得闻几回。大戏五千一朝聚，神韵演义中华髓。愿君观赏争早日，莫负人生此一回。“天生我材必有用”，万古机缘今日归。`
