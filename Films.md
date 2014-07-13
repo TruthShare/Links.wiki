@@ -12,6 +12,23 @@
 > ### 3. [龙缘 Dragon Tie 360P](http://pan.baidu.com/s/1eQh82n4)
 ![](https://public.tuk.livefilestore.com/y2pUeiXr3FaHt735c5O2zdAWs64rAlVZQ7f6onZ5pruqhxJLYYBWKSqdOkVsBQlay2ruderNxYRXGKq77QlaG5HTTai227I7wI1Ifp6xB2INtU/龙缘中的主人公.jpg)
 `龍緣，一個在天安門廣場發生的真實感人故事……主人公泽农（左一）纪实小说：`[**`《为你而来》`**`](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E5%B0%8F%E8%AF%B4/%E6%AD%A3%E8%A7%81%E5%B0%8F%E8%AF%B4%E9%9B%86.chm)
+
+***
+
 > ### 浪子奇缘 
 ![](http://r.photo.store.qq.com/psb?/V10F88Oq2qCw3y/yckAVkg0sHOSQsKUpIPLr31qjhqBORBK21nTu7pnusw!/o/dOWosjUMJwAA&bo=AASAAv4EHwMDAEU!)
 完善中。。
+
+***
+> 围剿
+![](https://public.tuk.livefilestore.com/y2p-unHGqgCQ0g2WuQ5wTWivLgu98B91gTGx7UXU9n4kmBmJPiXnT2-UhNu83PDHPBw-4KjnEwwlRQaTmgvl7EO9ZGPnscV1T_qeHYxhRtOol0/7.jpg)
+完善中。。
+
+***
+> 重生
+![](https://public.tuk.livefilestore.com/y2pINZSY8nz2f1oqObkXpZxJ9DJC2ORLws5sTa5QTS9EgyavdOX3zGTXN3JtUYUIYEVLFAviLIOx1FzBYGvBCS0d4YyK9ABy06J-8wvt9WrYl0/1.jpg)
+完善中
+
+***
+
+完善中。。。。
