@@ -16,5 +16,5 @@
 > ### 6.我们告诉未来
 
 > ### 7.风雨天地行
-
+![](https://public.dm2301.livefilestore.com/y2pLnOQOftvngZzQSn_6pepPAWx56rtqu64FfK71jITaj_NU9kAwVr_5UZMI15aZ3vuU8ldbWY1YmTMWLO5KbjCmqVcEzzbrsE21VBDSTWd2bg/9.png)
 > ### 8.九评共产党
