@@ -22,17 +22,18 @@
 
 > ### 5. [浪子奇缘 56在线](http://www.56.com/u00/v_MTAzMTI2ODU0.html) ---[`这里下载高清版`](http://pan.baidu.com/s/1i3j4oD3)
 ![](http://r.photo.store.qq.com/psb?/V10F88Oq2qCw3y/yckAVkg0sHOSQsKUpIPLr31qjhqBORBK21nTu7pnusw!/o/dOWosjUMJwAA&bo=AASAAv4EHwMDAEU!)
-完善中。。
+`《浪子奇缘》基于发生在中国的真实故事改编，影片讲述了一名平常百姓家的小浪荡子，同­时也是一家人的命根和希望，他的奇遇牵动了全家人的心，也改变了全家人的未来。`
 
 ***
 > ### 6. 围剿
 ![](https://public.tuk.livefilestore.com/y2p-unHGqgCQ0g2WuQ5wTWivLgu98B91gTGx7UXU9n4kmBmJPiXnT2-UhNu83PDHPBw-4KjnEwwlRQaTmgvl7EO9ZGPnscV1T_qeHYxhRtOol0/7.jpg)
-完善中。。
+`《围剿》男主角原野：“《围剿》是基于二零零五年，中国驻澳洲悉尼领馆政治处一等秘书陈用林出走，并曝光领馆内黑幕而创作的电影。影片中同时也穿插着近十年来在海外华人社区发生的很多大事件等等。”`
 
 ***
 > ### 7. 重生
 ![](https://public.tuk.livefilestore.com/y2pINZSY8nz2f1oqObkXpZxJ9DJC2ORLws5sTa5QTS9EgyavdOX3zGTXN3JtUYUIYEVLFAviLIOx1FzBYGvBCS0d4YyK9ABy06J-8wvt9WrYl0/1.jpg)
-完善中
+`两个女孩的奇缘，引出一段刻骨铭心的往事。在人生的绝境中，伟大的佛法让生命获得重生。`
+
 
 ***
 > ### 8. 善与恶
