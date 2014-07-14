@@ -9,28 +9,33 @@
 ![](https://public.tuk.livefilestore.com/y2pX5RIqtPEV8kfAG3u949X-FdMjDJo3Sa44rTvZYvdbb1XOpHZuUs5hozjsVJvFnHfYELpUe1xlzojzEJzuueORLRY50xJKGlSPN3NLtaA63Q/2006-10-24-zhenhan11.jpg)
 
 ***
-> ### 3. [龙缘 Dragon Tie 360P](http://pan.baidu.com/s/1eQh82n4)
+> ### [机缘](http://pan.baidu.com/s/1mg9M5a4)
+![](https://public.tuk.livefilestore.com/y2psNUom8ywvxReg1__CR21TOoeHASJ_xQfRhbRSeMQGHYq4FivyKr7MMeiu9XzajyiUfxO3_LYhBNfl5ZztbCJ6-AYRT1qv7vYIdjlgJaAB28/1.jpg)
+
+***
+
+> ### 4. [龙缘 Dragon Tie 360P](http://pan.baidu.com/s/1eQh82n4)
 ![](https://public.tuk.livefilestore.com/y2pUeiXr3FaHt735c5O2zdAWs64rAlVZQ7f6onZ5pruqhxJLYYBWKSqdOkVsBQlay2ruderNxYRXGKq77QlaG5HTTai227I7wI1Ifp6xB2INtU/龙缘中的主人公.jpg)
 `龍緣，一個在天安門廣場發生的真實感人故事……主人公泽农（左一）纪实小说：`[**`《为你而来》`**`](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E5%B0%8F%E8%AF%B4/%E6%AD%A3%E8%A7%81%E5%B0%8F%E8%AF%B4%E9%9B%86.chm)
 
 ***
 
-> ### 4. [浪子奇缘 56在线](http://www.56.com/u00/v_MTAzMTI2ODU0.html) 
+> ### 5. [浪子奇缘 56在线](http://www.56.com/u00/v_MTAzMTI2ODU0.html) ---[`这里下载高清版`](http://pan.baidu.com/s/1i3j4oD3)
 ![](http://r.photo.store.qq.com/psb?/V10F88Oq2qCw3y/yckAVkg0sHOSQsKUpIPLr31qjhqBORBK21nTu7pnusw!/o/dOWosjUMJwAA&bo=AASAAv4EHwMDAEU!)
 完善中。。
 
 ***
-> ### 5. 围剿
+> ### 6. 围剿
 ![](https://public.tuk.livefilestore.com/y2p-unHGqgCQ0g2WuQ5wTWivLgu98B91gTGx7UXU9n4kmBmJPiXnT2-UhNu83PDHPBw-4KjnEwwlRQaTmgvl7EO9ZGPnscV1T_qeHYxhRtOol0/7.jpg)
 完善中。。
 
 ***
-> ### 6. 重生
+> ### 7. 重生
 ![](https://public.tuk.livefilestore.com/y2pINZSY8nz2f1oqObkXpZxJ9DJC2ORLws5sTa5QTS9EgyavdOX3zGTXN3JtUYUIYEVLFAviLIOx1FzBYGvBCS0d4YyK9ABy06J-8wvt9WrYl0/1.jpg)
 完善中
 
 ***
-> ### 7. 善与恶
+> ### 8. 善与恶
 ![](https://public.tuk.livefilestore.com/y2p0YRRpoB_NYh5SCy4lXO4TiZjGxW_VKe2KGUyrQPj40Bc_YVGv40rE0Yd2tbeIWTMircSme8BcAwwqaI32DJxo2vdkI9eHX-uoLdKbh_IG40/2007-6-20-070620shenzhou05.jpg)
 完善中
 
