@@ -9,9 +9,9 @@
 ![](https://public.tuk.livefilestore.com/y2pX5RIqtPEV8kfAG3u949X-FdMjDJo3Sa44rTvZYvdbb1XOpHZuUs5hozjsVJvFnHfYELpUe1xlzojzEJzuueORLRY50xJKGlSPN3NLtaA63Q/2006-10-24-zhenhan11.jpg)
 
 ***
-> ### 3.[机缘](http://pan.baidu.com/s/1mg9M5a4)
+> ### 3.[机缘 720p高清](http://pan.baidu.com/s/1mg9M5a4)
 ![](https://public.tuk.livefilestore.com/y2psNUom8ywvxReg1__CR21TOoeHASJ_xQfRhbRSeMQGHYq4FivyKr7MMeiu9XzajyiUfxO3_LYhBNfl5ZztbCJ6-AYRT1qv7vYIdjlgJaAB28/1.jpg)
-
+`观众：非常高兴最近十多年以来看了这么一部干干净净，情节那么吸引人，感动到流泪的影片！真干净，也只有这些人能够拍出这么纯美的电影。谢谢这些演员和制作人员！！`
 ***
 
 > ### 4. [龙缘 Dragon Tie 360P](http://pan.baidu.com/s/1eQh82n4)
