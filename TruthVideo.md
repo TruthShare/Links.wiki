@@ -28,5 +28,8 @@
 ![](https://public.dm1.livefilestore.com/y2pBJch6cdvdA-td5Oqt29MGOC8lyZkAu3mUJgD7zd9eDe-5bFDoFi3IULa9c3Kzsq0EH2YETkweRXQJlU4cBXdbN77XyD37GBqFdrGQ0I-Fm0/5.jpg)
 > ### 8.[风雨天地行](http://pan.baidu.com/s/1c0mwt7U)
 ![](https://public.dm1.livefilestore.com/y2pZKEGkFMVcYyNgiR-8AAML3AFdwIisdpVJ8TZ880CTp7Epk9t9Y00toTQyhO3EDbtIpAvdL5fmfXK6-PiBT14BiYccXLhvInk5xeV6b6oPWQ/6.jpg)
+
+***
+
 > ### 9.九评共产党，完善中
 ![](https://public.dm1.livefilestore.com/y2pW7j4v7J4l53PGQQ3HirZUBzFDPg8koJ2VknUwI51IyRmJpnrYoUHx_hMjpqtEzZvLSvle8JdGkQ7hQk0-lz4TC5Nzv_pmmXuBUHnVb57BRc/7.jpg)
