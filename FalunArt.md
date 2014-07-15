@@ -1,5 +1,5 @@
 # **真·善·忍国际美展**
-![](https://public.dm1.livefilestore.com/y2pr4NeJIWgWiYTJ2-iodlf19MxrNkTsBbWxV4375z6JW2AF8NILDsVbx-3tgvIqzcviKh34K76vA8rfxh7gdB890CFVoQb21g9rGkWPHl29Kg/捕获%201.PNG)
+![](https://public.dm1.livefilestore.com/y2pmQQBS5bADMHxhUJnUYLhrw09Vl62Po95T2ma6xDWKltdhCUYsN5q6XrbNRVcD9swDd9cXuKyehIKmmlI1S7qK7eFTLZYFpFnOXPaxB4Kw-s/火狐截图1%201.jpg)
 ### **电子书：**[`真·善·忍国际美展`](https://public.dm1.livefilestore.com/y2pmQQBS5bADMHxhUJnUYLhrw09Vl62Po95T2ma6xDWKltdhCUYsN5q6XrbNRVcD9swDd9cXuKyehIKmmlI1S7qK7eFTLZYFpFnOXPaxB4Kw-s/火狐截图1%201.jpg)
 ![](https://public.dm1.livefilestore.com/y2pxBFGnbh1Yh5HnydUlkPsPBxpV6hXeywhCS-f3JTu-5S-b8bX4R2PbHhPZytdlDBlkrq-gT76_H9BxUxBxwz-E0OE5SbLnltIxucuhxsBYjU/火狐截图2%201.jpg)
 ![](https://public.dm1.livefilestore.com/y2pg0hTFv7pf_VkkhcLRjKrfywHNaO2a8q2iBtrRTvQVdG2mhwSZLpBOWjGdJknxFGRvtgFyHIX5BEs4lQ0DH9cV7QE1JK9SWQ-URwZZAZ6BpU/火狐截图3%201.jpg)
