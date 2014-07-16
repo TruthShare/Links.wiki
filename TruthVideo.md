@@ -46,6 +46,9 @@
 `该片客观地再现了许多鲜为人知的历史事实，随着江泽民等因残酷迫害法轮功在多国被起诉丑闻的曝光，该片在海外的收视率也在暴升，甚至其解说词也被海外新闻网站作为连载争相转载。`
 
 ***
+> ## 8.[明慧十方](http://pan.baidu.com/s/1dDd6Ogx)
+
+***
 
 > ## 8.[风雨天地行](http://pan.baidu.com/s/1c0mwt7U)
 ![](https://public.dm1.livefilestore.com/y2pZKEGkFMVcYyNgiR-8AAML3AFdwIisdpVJ8TZ880CTp7Epk9t9Y00toTQyhO3EDbtIpAvdL5fmfXK6-PiBT14BiYccXLhvInk5xeV6b6oPWQ/6.jpg)
