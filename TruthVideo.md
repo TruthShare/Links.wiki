@@ -50,12 +50,12 @@
 
 ***
 
-> ## 8.[风雨天地行](http://pan.baidu.com/s/1c0mwt7U)
+> ## 9.[风雨天地行](http://pan.baidu.com/s/1c0mwt7U)
 ![](https://public.dm1.livefilestore.com/y2pZKEGkFMVcYyNgiR-8AAML3AFdwIisdpVJ8TZ880CTp7Epk9t9Y00toTQyhO3EDbtIpAvdL5fmfXK6-PiBT14BiYccXLhvInk5xeV6b6oPWQ/6.jpg)
 `这是一部由法轮功修炼者制作，和冒着生命危险传播的系列真相片。它澄清了中共在镇压法轮功的过程中制造的种种谎言，并带领观众走进这一群在腥风血雨中还坚持真、善、忍信仰的修炼者的内心世界，了解他们的所思所行。`
 
 ***
 
-> ## 9.[九评共产党](http://pan.baidu.com/s/1qWqbDc4)
+> ## 10.[九评共产党](http://pan.baidu.com/s/1qWqbDc4)
 ![](https://public.dm1.livefilestore.com/y2pW7j4v7J4l53PGQQ3HirZUBzFDPg8koJ2VknUwI51IyRmJpnrYoUHx_hMjpqtEzZvLSvle8JdGkQ7hQk0-lz4TC5Nzv_pmmXuBUHnVb57BRc/7.jpg)
 `《九评共产党》已被中国政府列为第一禁书, 这是一本全面解读分析共产党的奇书﹗中共尽管多次下达严禁九评内部文件﹐ 但一直不敢提《九评》二字。《九评共产党》，给为祸人间一个多世纪的国际共产主义运动，特别是中国共产党盖棺论定。是一篇将在历史上留下深远影响的不朽之作。`
