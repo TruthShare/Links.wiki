@@ -1,5 +1,5 @@
 # **真相视频**
-> ### 1.伪火  完善中
+> ### 1.[伪火](http://pan.baidu.com/s/1o6uPydW)
 ![](https://public.dm1.livefilestore.com/y2pFCnSgeYlYFZGKEw4N5sG-wi51ZsWGkCrwzipXSiKMIK19JqxwgbI5rQ0EfWeaKB3wW34uAMtVQDNi8kYjQBNf8o2uo060pizqSysHEp-Xs8/1.jpg)
 
 ***
@@ -37,5 +37,5 @@
 
 ***
 
-> ### 9.九评共产党，完善中
+> ### 9.[九评共产党](http://pan.baidu.com/s/1qWqbDc4)
 ![](https://public.dm1.livefilestore.com/y2pW7j4v7J4l53PGQQ3HirZUBzFDPg8koJ2VknUwI51IyRmJpnrYoUHx_hMjpqtEzZvLSvle8JdGkQ7hQk0-lz4TC5Nzv_pmmXuBUHnVb57BRc/7.jpg)
