@@ -1,5 +1,5 @@
 # **真相视频**
-> ### 1.[伪火](http://pan.baidu.com/s/1o6uPydW)
+> ## 1.[伪火](http://pan.baidu.com/s/1o6uPydW)
 ![](https://public.dm1.livefilestore.com/y2pFCnSgeYlYFZGKEw4N5sG-wi51ZsWGkCrwzipXSiKMIK19JqxwgbI5rQ0EfWeaKB3wW34uAMtVQDNi8kYjQBNf8o2uo060pizqSysHEp-Xs8/1.jpg)
 `分析2001年天安门自焚事件的影片《伪火》（False Fire） 获获第51届哥伦布国际电影电视节荣誉奖。该片由北美非盈利中文电视台“新唐人”制作。`
 `在《伪火》这部影片中，新唐人电视台制作人分析了中国中央电视台自焚报道的漏洞，揭示天安门自焚事件极有可能是中国江氏政府为栽赃法轮功、并为镇压法轮功制造借口而炮制的一起伪案。`
