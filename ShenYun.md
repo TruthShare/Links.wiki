@@ -2,7 +2,7 @@
 ### `“神创造的人类，所能创造出的最高最好的艺术！”`
 ![神韵2014](https://public.dm1.livefilestore.com/y2pP38mALzrBBrC54aGmuRF3emleE6zN4SCXO6qWYAB63jC_xtOiPQs7nZ5NY0baKayIgHnUDo7d7OdA0W9ZpsvQHBeomv5KfRTSmSPXQkNPZY/22.png)
 ### `“我来这家以我名字命名的剧院看秀有四十五年了，但从来没有见过（神韵）这样的演出。我喜欢神韵的服装、充满活力舞蹈赏心悦目、演员技巧高超；西方古典与中国乐器相结合，神韵音乐很舒缓；美丽如画的天幕背景，我不熟悉这种美好的艺术形式，但是绝对度过了一个非常美妙的夜晚。令我心情愉快，我被迷住了，我想未来能了解更多。我相信神韵是中国传统的表现，我也知道在中国却看不到。我爱中国传统古典舞蹈的风格，我希望在未来看到更多这样的舞蹈。”`
-### ————世界第六、纽约第一大富豪大卫·寇克（David H. Koch）
+### ——世界第六、纽约第一大富豪大卫·寇克（David H. Koch）
 ![](https://public.dm1.livefilestore.com/y2pqIdExE7N81w8A1BObcYS4o3S4M2rytvlz4d05AUM8YqKgQ4FJeEp7j77m9XwNPLazebUcy8LI8bTOR80zuqxZu8tfyfOrG7sruYOBnLWnw4/123.jpg)
 ![](https://public.dm2301.livefilestore.com/y2p3Q-IqSJj0DcwzTMIWkPX3sN5i6oxvhT2yGs3D3d_5InEgetFCk18VgVX47udzpoL5pJSboX27C3W8EcCiRNEm4rXga21focTdUuGP4PUctw/25_n.png)
 ![](https://public.dm2301.livefilestore.com/y2poa-hUaaHb6cDSkEQ0rpD_iB-APA7Ki1rHFyUHodf36oGPKu7WE76aByc_pFZYxdYwhKDg_KRE7Zk_VS0l61XFRbhfywE_aLhCk8tuwaFlB8/psb%20%2897%29.jpg)
