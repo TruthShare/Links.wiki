@@ -17,9 +17,11 @@
 # **你我有缘**
 #### [`用一种美，可以震撼心灵！欣赏大幅美术作品`](https://github.com/TruthShare/Links/wiki/FalunArt)
 ![](https://public.dm1.livefilestore.com/y2p-I5EqXyvghtO5KNv9Jx-iRHWp7N5k_wAHtbsG7N2O0-xStnSU4FKhUJ-rgbPXpFJI_92HddQZ-dY6CyycBDrGlZem5G9moMzlQsKCTaHRbc/77.jpg)
+
 “真正的艺术不为取悦于人，而是为了把人们领向更高的智慧与真理。艺术作品的普世性与永恒性，在于它超越时间与空间的美与内涵，在于它能够净化人的心灵，使人升华。只有这样的作品，才能经得起历史的考验。”
 #### [`一个欺世骗局`](https://ws.cubbyusercontent.com/p/download/_32801a597021465ebda1fd55afcd86a4/cubby2/%E4%BC%AA%E7%81%AB%EF%BC%88%E5%A4%A9%E5%AE%89%E9%97%A8%E8%87%AA%E7%84%9A%E7%9C%9F%E7%9B%B8%EF%BC%89.mp4/926146811)
 ![](https://public.dm1.livefilestore.com/y2p_eFLrJlTqPOD3JEhtkG93W3Pr47PoLP-nynUmsN_lFjiTwV1hrg09lGUMXsDKLDKJ2XGh1LVgKhEZUWSmpRr3E8c3HPfAWS7_8hGVXUXHQY/1.jpg)
+
 正是这场精心设计的“表演”，挑起了多少对无辜同胞的仇恨和恐惧，它的煽动如此之强，以至到今天都无法消除……
 #### [`为你而来`](http://pan.baidu.com/s/1eQh82n4)
 
@@ -28,9 +30,11 @@
 —— 多尔奈基（Zenon .A. Dolnyckyj），加拿大
 #### [`现代人的修炼故事`](https://spideroak.com/share/GUYTG/zsr/m%3A/data/good/assimilate.swf)
 ![](https://public.dm1.livefilestore.com/y2pAvGtSaaI5HrPC947yYW2BOYpH5fXLwP_d98ikw74fC5n5JsPX2nYBcpNoV4O3uI_msRYh1vbsfIUtF5YLr7oGFGvpTymg0Z-oFaGa0uqS7E/3.jpg)
+
 《同化法光》是一本关于现代人修炼的故事集锦，一共收集了一百多篇法轮功学员的修炼故事，这些故事均来源于“明慧网”。这些法轮功学员来自大陆、台湾、欧美，有华裔、也有西方各族裔，分属不同的社会阶层和背景，因不同的机缘得以接触法轮功（又称法轮大法），从而走上修炼的道路。通过通读法轮大法的著作并按照法轮大法所教导的真善忍提高自己的心性，并辅以炼习法轮大法的五套功法，他们获得了道德的升华和身心的净化。这本书所奉献给您的就是这些人的真实而感人的故事。
 #### [`风雨天地行之——历劫`](http://pan.baidu.com/s/1c0mwt7U)
 ![](https://public.dm1.livefilestore.com/y2pZuiihKgcnbacrPlAIPA-O9dHbq0TIqF8oW4-j6sFsPkC0QpQ5fdxPZ80oDVGyg853hmv-8M_hhUWptqE-FKppuC20PXjEm7v-AXkjC9Ed6M/4.jpg)
+
 “亲爱的祖国，我们多希望在这片土地上，正气回升，人人善待，带给国家真正的希望。古往今来，多少忠义之士精忠报国，冒死进谏，丹心照千古。今天，为了国家的长远未来，请给真善忍应有的位置。我们不想太多说我们受到的不公对待，如果因此能唤起人们更多的正念和良知，我们无怨无悔。”
 
 ————一位法轮功学员给政府的公开信
@@ -40,6 +44,7 @@
 4.25事件是否是中共所说的法轮功在“围攻中南海”？这场镇压是否真的是由学员们的上访引起的呢？这个视频将带我们一起回顾这段历史。
 #### [`法轮大法洪传世界`](https://ws.cubbyusercontent.com/p/_32801a597021465ebda1fd55afcd86a4/cubby2/%E5%A4%A7%E6%B3%95%E6%B4%AA%E4%BC%A0.mp4/926145420)
 ![](https://public.dm1.livefilestore.com/y2pRBOTPpj2RVeGPj92Jv0IBrCwB-hRRhpOHhIDhbcM2fGVs2AAirSwBbX0ikqywDUbcqUQ4PCfIRQKaAyjwJK9Vm7FesKVW8q0vS9BncwmRuE/8.jpg)
+
 法轮大法自1992年传出，虽被中共残酷镇压，如今却已传遍世界一百多个国家和地区，获得各个国家数千项的褒奖和支持信函，赢得了无数世界各族裔人民的喜爱。听信了中共的谎言的朋友们啊，这样的反差，是不是很值得我们深思呢？
 #### `孙延军的故事`
 
@@ -50,17 +55,21 @@
 孙延军先生，毕业于中国吉林大学，获得哲学博士学位。他是原北京首都师范大学心理学系副教授，北京市高校师资培训中心特聘专家，他拥有国内外学术领域的多种学术头衔。他以对中国佛教禅宗的深入研究，撰写了中国宗教心理学领域的第一篇博士学位论文。孙教授于2008年获北京市政府重点学科基金资助，赴美国进行宗教心理学研究。作为一个职业宗教学者，他对人类的信仰体系可谓见多识广，而且对中国传统文化有全面、系统、深入的研究。
 #### [`走出政治，走入修炼`](http://pan.baidu.com/s/1dDd6Ogx)
 ![](https://public.dm1.livefilestore.com/y2pUzPRanSzmjyBWMrPIshrLKtwQ6aM2eWMPd-i14dYkGmFJFp1u74XDHMuyu5YxBG130X_iSwtTQw66zKW_I-CdkLFFlZCcIDtv4iNeCNCZK4/6.jpg)
+
 现年七十二岁的叶浩，一九三七年出生于中国福州，一九五九年毕业于清华大学。一个从青年时代就接受共产党“政治干部”教育的知识份子、一个把“政治生命”、“政治灵魂”看得高于一切的公安部高级官员，为什么敢于涉足被共产党指为“封建迷信”的气功研究呢？在探索了至少八个不同的科学领域、大量攻读了马克思主义和共产党历史、深入研究了中国文化之后，叶浩是如何成为一名法轮大法修炼者的呢？在叶浩先生看来，法轮大法究竟是什么？修炼在西方文化中是否有依据？
 #### [`从西方到东方`](http://pan.baidu.com/s/1dDd6Ogx)
 Kevin 生于1964年，于北京大学物理系毕业后，来到美国弗吉尼亚大学攻读物理博士，又跟随佛罗里达州迈阿密大学的一位导师学习海洋物理，然后又到加州大学伯克利分校学习了生物物理。在探索了许多不同学科，掌握了大量普通人无法掌握的科学知识后，Kevin 于1999年开始修炼法轮大法。作为一个学习了现代科学的，具有科学思想的人为什么会来学习法轮功呢？听过 Kevin 讲述自己的经历后，朋友们也许会得出自己的答案。
 #### `永恒的电波`
 ![](https://public.dm1.livefilestore.com/y2pBXd88gCSbLTiXz37hIgABGJT4Ln5xxTF7jReNwlmYm6nY-p5y9OTuQycQ-kfXQjbBh9HwPb9_SXLiRaTDGD0ympoW8Y_CDl3Ny1IBjfqN2Q/9.jpg)
+
 “8条鲜活的生命，15个人的青春，成百上千个家庭的幸福，换取了这整整50分钟的真相，而这50分钟的真相，从此再不会从长春人的心中抹去……”
 #### `愿把众生托在手心上`
 ![](https://public.dm1.livefilestore.com/y2p1KfrvpemMHfzS8KDa8qUnVmKi-DWunTVPm0Z6rQk6I2tmR-NE7B5E4_LdmE7Yh5Mgw9GHj3HUzt1AEtDtLv_sml33B6Ax5PnD6wSHPwoNgE/0.jpg)
+
 “名声最坏的恶警王某居然给我回信了，并问我是谁。这一问让我想起了往事，想起她对我们很多同修的酷刑迫害。我便问自己：恨她吗？假如灾难来临，假如眼见她掉進水火之中了，还会拉她上来吗？只这样一想，大法弟子的“慈悲”油然而生。于是调整好心态，专门给她写了一封劝善信发过去。那一刻，我对她几年的怨恨荡然无存，唯有对一个作恶多端的生命的担心和可怜。而在发短信的当晚，我梦见她在我面前落泪了……”
 #### `中国的良心`
 ![](https://public.dm1.livefilestore.com/y2pJkMRoxm0n9lCiaw_6JJu62arQFtFaSrSVUl9ew7OqLF6_JPfJd-UlZDsb_1LBH5VzOOAD4jx6ZtoMDWn9VuNkSyeN7w5yW1-YJs7a1TUcHg/22.jpg)
+
 高律师在这封致胡温的公开信中，记录了他对法轮功学员亲自调查而获得的第一手材料，其中包括了大量骇人听闻的迫害细节，其残忍程度是足以让每一个具有血肉之躯的人的心灵煎熬。我不知道高律师是怎样艰难地完成了这封信，但我们知道高律师因曝光这些资料被数次抓捕，至今被关在监狱。高律师为讲出真相付出了常人难以想象的代价，希望朋友能从这位良心律师留下的这篇文字中，看到一个和谐媒体上看不到的真实。
 #### `草庵居士谈法轮功`
 `草庵居士：美籍华人，网络作家和经济时政评论家，美国亚太人权基金会执行长。著有数百万字的经济评论文章；主持过二百多集的电视和广播评论节目；在全球数十家大学讲过课，也在全球数十个城市和国家作过演讲。`
@@ -86,6 +95,7 @@ Kevin 生于1964年，于北京大学物理系毕业后，来到美国弗吉尼�
 如果以大学学历为标准，法轮功修炼者大学学历以上人员竟然占了73.71%。以这个数据衡量，无论是用美国还是中国的标准，他都可以算是一个社会精英集团。
 #### `仲维光谈法轮功`
 ![](https://public.dm1.livefilestore.com/y2pANY826jFI0BveicFh9iUpBVkDdeyH6FCYke4b4_-9ABrS29erpI8BDbRqr8QMBAMT88iYUzCP0h-Xfz3TBJX-i3736Ja0TdjHESnUnbbABk/11.jpg)
+
 　“我做为一个自由主义学者，做为一个怀疑论者，做为一个非法轮功学员，为什么能够心平气和的理解法轮功学员，能够从“七二零”这个事件里，及其其后十二年的发展中越来越多的学到一些东西，越来越多的知道一些东西推动自己的认识。我为什么能够这样呢？我觉得很重要的一点，就是我能够心平气和的理解法轮功学员和他们的追求。”
 
 `仲维光，一九七八年考入大学学习物理，八三年考取中国科学院自然科学史所近代物理学思想史许良英教授研究生，毕业后留所工作。八八年到德国，后在波鸿鲁尔大学马汉茂教授处研究当代中国知识分子和思想问题。九十年代中期后作为自由思想工作者，继续研究当代极权主义思想问题，波普和他的批判理性主义，以及其它当代科学思想和文化问题。`
