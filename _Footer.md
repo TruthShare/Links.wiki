@@ -1,1 +1,1 @@
-如果下载链接失效，可致信gootruths@gmail.com提醒版主更新，谢谢。
+点击"Pages"下面的“Home”,可查看主页内容。如果下载链接失效，可致信gootruths@gmail.com提醒版主更新，谢谢。
