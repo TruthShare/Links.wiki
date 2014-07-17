@@ -65,8 +65,8 @@
 
 现年七十二岁的叶浩，一九三七年出生于中国福州，一九五九年毕业于清华大学。一个从青年时代就接受共产党“政治干部”教育的知识份子、一个把“政治生命”、“政治灵魂”看得高于一切的公安部高级官员，为什么敢于涉足被共产党指为“封建迷信”的气功研究呢？在探索了至少八个不同的科学领域、大量攻读了马克思主义和共产党历史、深入研究了中国文化之后，叶浩是如何成为一名法轮大法修炼者的呢？在叶浩先生看来，法轮大法究竟是什么？修炼在西方文化中是否有依据？
 
-#### [`电影：《震撼》`](http://pan.baidu.com/s/1dDd6Ogx)
-![](https://github.com/TruthShare/Links/wiki/Films)
+#### [`电影：《震撼》`](https://github.com/TruthShare/Links/wiki/Films)
+![](https://public.dm1.livefilestore.com/y2pgrnlKBzm_D3LXDtr0GFpqiulNz-fYPYaITpOldpQ8tXHESAaX3NXARBne5oa7Mv5WOE78Xk3kax9OqjDLjG4g6MSfeu6Bg336xnqh-cBfnE/zhenhan.jpg)
 
 这是一个真实的故事。这部电影没有眩目的视觉特效，没有强大的明星阵容，有的只是那些无名的，永远不可能成为这个社会的焦点的普通百姓。可是，只要走过那段岁月的人们，看过这部影片，都会流下眼泪。为什么？因为那就是曾经发生在我们身边的故事，那段艰难的日日夜夜的真实。
 #### [`从西方到东方`](http://pan.baidu.com/s/1dDd6Ogx)
@@ -84,6 +84,7 @@ Kevin 生于1964年，于北京大学物理系毕业后，来到美国弗吉尼�
 
 #### [`最完美的艺术`](https://github.com/TruthShare/Links/wiki/ShenYun)
 “神创造的人类，所能创造出的最高最好的艺术！”
+
 ![](https://public.dm1.livefilestore.com/y2pG8rz6m8VeueeNWy-yz3fenFw30EiVAuU2_YXfMtjrGhZ8nHd7etrSdfXjhsjvieR2JNXFTIzbAA0xR0TC7RYhXL-0OKLPwg3_a8zIs8xgqg/sy.jpg)
 
 “我来这家以我名字命名的剧院看秀有四十五年了，但从来没有见过（神韵）这样的演出。我喜欢神韵的服装、充满活力舞蹈赏心悦目、演员技巧高超；西方古典与中国乐器相结合，神韵音乐很舒缓；美丽如画的天幕背景，我不熟悉这种美好的艺术形式，但是绝对度过了一个非常美妙的夜晚。令我心情愉快，我被迷住了，我想未来能了解更多。我相信神韵是中国传统的表现，我也知道在中国却看不到。我爱中国传统古典舞蹈的风格，我希望在未来看到更多这样的舞蹈。”
