@@ -17,7 +17,7 @@
 ***
 
 # 你我有缘
-#### [〝真善忍〞国际美展](https://github.com/TruthShare/Links/wiki/FalunArt)
+#### 用一种美，可以震撼心灵[`欣赏大幅美术作品`](https://github.com/TruthShare/Links/wiki/FalunArt)
 “真正的艺术不为取悦于人，而是为了把人们领向更高的智慧与真理。艺术作品的普世性与永恒性，在于它超越时间与空间的美与内涵，在于它能够净化人的心灵，使人升华。只有这样的作品，才能经得起历史的考验。”
 
 ***
