@@ -23,7 +23,7 @@
 ![](https://public.dm1.livefilestore.com/y2p_eFLrJlTqPOD3JEhtkG93W3Pr47PoLP-nynUmsN_lFjiTwV1hrg09lGUMXsDKLDKJ2XGh1LVgKhEZUWSmpRr3E8c3HPfAWS7_8hGVXUXHQY/1.jpg)
 
 正是这场精心设计的“表演”，挑起了多少对无辜同胞的仇恨和恐惧，它的煽动如此之强，以至到今天都无法消除……
-#### [`为你而来`](http://pan.baidu.com/s/1eQh82n4)
+#### [`为你而来`](http://pan.baidu.com/s/1dDiqUop)
 ![](https://public.dm1.livefilestore.com/y2p7tItkllvZ48bcFxlY8D3NyVIyohKskvKrlIaK7fBbBX8Wd0C4CGlfg58E0PHQfFIe4Qtvzkkn4cBJtVBprLPBMoGYxypMLh0oewXPmag-FM/2.jpg)
 
 “法轮大法来自于你们中国那块土地和中华民族博大精深而又美好的文化。如果没有他，我不会是今天这样一个人的。带着最深的敬意，我踏上了你们的国土，为了你们而支持真理。我希望我这一副外族的面孔和纯净的心能够唤起你们心中依然存在的善良。”
@@ -60,7 +60,7 @@
 后来，我回到夏威夷后，一口气读完其余部分。感到我在过去有关修炼问题、宗教信仰问题的许多疑问，全部得到了圆满解释，这部书确实是用最浅白的语言，讲了最高深的道理，可谓天机尽泄！我当时立即就产生了一种紧迫感。我想，我怎么这么不幸呢？十年前我为什么就没看出来这些内容来呢？”
 
 `孙延军先生，毕业于中国吉林大学，获得哲学博士学位。他是原北京首都师范大学心理学系副教授，北京市高校师资培训中心特聘专家，他拥有国内外学术领域的多种学术头衔。他以对中国佛教禅宗的深入研究，撰写了中国宗教心理学领域的第一篇博士学位论文。孙教授于2008年获北京市政府重点学科基金资助，赴美国进行宗教心理学研究。作为一个职业宗教学者，他对人类的信仰体系可谓见多识广，而且对中国传统文化有全面、系统、深入的研究。`
-#### [`走出政治，走入修炼`](http://pan.baidu.com/s/1dDd6Ogx)
+#### [`走出政治，走入修炼`](http://pan.baidu.com/s/1pJnwmdt)
 ![](https://public.dm1.livefilestore.com/y2pUzPRanSzmjyBWMrPIshrLKtwQ6aM2eWMPd-i14dYkGmFJFp1u74XDHMuyu5YxBG130X_iSwtTQw66zKW_I-CdkLFFlZCcIDtv4iNeCNCZK4/6.jpg)
 
 现年七十二岁的叶浩，一九三七年出生于中国福州，一九五九年毕业于清华大学。一个从青年时代就接受共产党“政治干部”教育的知识份子、一个把“政治生命”、“政治灵魂”看得高于一切的公安部高级官员，为什么敢于涉足被共产党指为“封建迷信”的气功研究呢？在探索了至少八个不同的科学领域、大量攻读了马克思主义和共产党历史、深入研究了中国文化之后，叶浩是如何成为一名法轮大法修炼者的呢？在叶浩先生看来，法轮大法究竟是什么？修炼在西方文化中是否有依据？
@@ -69,7 +69,7 @@
 ![](https://public.dm1.livefilestore.com/y2pgrnlKBzm_D3LXDtr0GFpqiulNz-fYPYaITpOldpQ8tXHESAaX3NXARBne5oa7Mv5WOE78Xk3kax9OqjDLjG4g6MSfeu6Bg336xnqh-cBfnE/zhenhan.jpg)
 
 这是一个真实的故事。这部电影没有眩目的视觉特效，没有强大的明星阵容，有的只是那些无名的，永远不可能成为这个社会的焦点的普通百姓。可是，只要走过那段岁月的人们，看过这部影片，都会流下眼泪。为什么？因为那就是曾经发生在我们身边的故事，那段艰难的日日夜夜的真实。
-#### [`从西方到东方`](http://pan.baidu.com/s/1dDd6Ogx)
+#### [`从西方到东方`](http://pan.baidu.com/s/1pJnwmdt)
 ![](https://public.dm1.livefilestore.com/y2pYiA73GSZFE_caQ1bIvwZUdCJDOXD1Xtivgxe0nmyJnFTRRyr5sQsgV4OK8E0edl07POoO27D9o2Wl1cfuFX4XQotaM4ivZenanafRRsykZI/kevin.jpg)
 
 Kevin 生于1964年，于北京大学物理系毕业后，来到美国弗吉尼亚大学攻读物理博士，又跟随佛罗里达州迈阿密大学的一位导师学习海洋物理，然后又到加州大学伯克利分校学习了生物物理。在探索了许多不同学科，掌握了大量普通人无法掌握的科学知识后，Kevin 于1999年开始修炼法轮大法。作为一个学习了现代科学的，具有科学思想的人为什么会来学习法轮功呢？听过 Kevin 讲述自己的经历后，朋友们也许会得出自己的答案。
