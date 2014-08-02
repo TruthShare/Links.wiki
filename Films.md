@@ -26,7 +26,7 @@
 
 ***
 
-### [1. 蕃薯大俠 Brave yam 720P高清](http://pan.baidu.com/s/1dDszPQx)
+### [1. 蕃薯大俠 Brave yam 720P高清](http://pan.baidu.com/s/1mg9MV36)
 ![](https://public.tuk.livefilestore.com/y2poOz58oqbqSK5Ij8pBXd3pR3I3cLeJF2PMqy75KDc2STL0WFwdsNmlLk3hd2J5de4cTWi4Oh2feYDPVZXXWp_M7WaKofGkd4QmU2dyXNa-44/1.PNG)
 #### 很久很久以前......
 #### 中土大地本來是一片欣欣向榮，百花齊放。
@@ -43,7 +43,7 @@
 
 ***
 
-### 3.[机缘 Destined 720p高清](http://pan.baidu.com/s/1mg9M5a4)
+### 3.[机缘 Destined 720p高清](http://pan.baidu.com/s/1sjK2ilB)
 ![](https://public.tuk.livefilestore.com/y2psNUom8ywvxReg1__CR21TOoeHASJ_xQfRhbRSeMQGHYq4FivyKr7MMeiu9XzajyiUfxO3_LYhBNfl5ZztbCJ6-AYRT1qv7vYIdjlgJaAB28/1.jpg)
 #### 问世间情为何物？直教生死相许？升华与传说，理性和情感，烂漫与现实，平凡与神迹..­....尽在此片。
 #### 我喜欢看这部电影"机缘"。虽然不认识那些演员，但我认为他们的­演技很自然。在众多美丽的演员中, 他们看起来很新鲜， 为华人娱乐圈引进新的气息。
@@ -52,7 +52,7 @@
 
 ***
 
-### 4. [龙缘 Dragon Tie 360P](http://pan.baidu.com/s/1eQh82n4)
+### 4. [龙缘 Dragon Tie 360P](http://pan.baidu.com/s/1o6AyP1S)
 ![](https://public.tuk.livefilestore.com/y2pUeiXr3FaHt735c5O2zdAWs64rAlVZQ7f6onZ5pruqhxJLYYBWKSqdOkVsBQlay2ruderNxYRXGKq77QlaG5HTTai227I7wI1Ifp6xB2INtU/龙缘中的主人公.jpg)
 #### “法轮大法来自于你们中国那块土地和中华民族博大精深而又美好的文化。如果没有他，我不会是今天这样一个人的。带着最深的敬意，我踏上了你们的国土，为了你们而支持真理。我希望我这一副外族的面孔和纯净的心能够唤起你们心中依然存在的善良。”
 #### —— 多尔奈基（Zenon .A. Dolnyckyj），加拿大
@@ -60,7 +60,7 @@
 
 ***
 
-### 5. [浪子奇缘 56在线](http://www.56.com/u00/v_MTAzMTI2ODU0.html) ---[`这里下载高清版`](http://pan.baidu.com/s/1i3j4oD3)
+### 5. [浪子奇缘 720P](http://pan.baidu.com/s/1i387mgl)
 ![](http://r.photo.store.qq.com/psb?/V10F88Oq2qCw3y/yckAVkg0sHOSQsKUpIPLr31qjhqBORBK21nTu7pnusw!/o/dOWosjUMJwAA&bo=AASAAv4EHwMDAEU!)
 #### 《浪子奇缘》基于发生在中国的真实故事改编，影片讲述了一名平常百姓家的小浪荡子，同­时也是一家人的命根和希望，他的奇遇牵动了全家人的心，也改变了全家人的未来。
 
