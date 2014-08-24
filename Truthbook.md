@@ -10,4 +10,4 @@
 ##### [`调查录音：205医院泌尿外科主任陈荣山承认移植供体来自在押的法轮功人员，并经过了法院。`](https://storage.live.com/items/6E4DD69B11AA9B18!243?.mp3)
 ##### [`调查录音：陈荣山保证能保守摘取法轮功练习者器官做器官移植手术的机密。`](https://storage.live.com/items/6E4DD69B11AA9B18!238?.mp3)
 ![](https://public.dm1.livefilestore.com/y2pfKqEir-x8cexgPRauIBScOrURXD7sENcKnncBADB4WXBeExv3Rhbp4qtgnObiv0DPcM-DeT0QqIo_9hgKGdG0cpdBkHCp1B4nSQoa9L7nSQ/活摘.jpg)
-### [`点此查看本文另一版本`](https://public.dm1.livefilestore.com/y2pgyxe-oOlwsJ2i52TgA7IquCOondO8y6w7nEc2gkrImzgr0oGV1WLuZl-rnuIwWtAvmMrOiFoQozfIYdxfdZOPTG7RYJUQdf9V51t5PJp7Hg/PS%E7%BD%91%E9%A1%B5123.jpg?psid=1)
+### [`→点此查看本文完整版本`](https://public.dm1.livefilestore.com/y2pgyxe-oOlwsJ2i52TgA7IquCOondO8y6w7nEc2gkrImzgr0oGV1WLuZl-rnuIwWtAvmMrOiFoQozfIYdxfdZOPTG7RYJUQdf9V51t5PJp7Hg/PS%E7%BD%91%E9%A1%B5123.jpg?psid=1)
