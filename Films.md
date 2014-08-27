@@ -1,5 +1,5 @@
 # **电影纪实**
-### 1.[角逐奥斯卡影片，《自由中国》](http://pan.baidu.com/s/10E6ia)
+### 1.[角逐奥斯卡影片 《自由中国》](http://pan.baidu.com/s/10E6ia)
 ![](https://public.dm1.livefilestore.com/y2pyQ31nSWtqcee_9FIGY3etkJDlH2_yyD3dq4fhnwxV1oJMyxNT4Ngla4_Zidd9441oflroTohE8ojumdgl7ToYkBnYnY5UicWywstgFKqwgU/FreeChina_webposter%281%29.jpg)
 #### “扣人心弦的故事，震撼人心的讲述”——《纽约时报》(2013年6月6日)
 #### 只因一个相同的信念，一个生活在北京的女人同一个生活在纽约的男人，他们的命运无可避免的纠结在一起…
@@ -66,7 +66,7 @@
 
 ***
 
-### 7. [围剿](http://pan.baidu.com/s/1ntiHiFB)
+### 7. [围剿，360P普清](http://pan.baidu.com/s/1ntiHiFB)
 ![](https://public.tuk.livefilestore.com/y2p-unHGqgCQ0g2WuQ5wTWivLgu98B91gTGx7UXU9n4kmBmJPiXnT2-UhNu83PDHPBw-4KjnEwwlRQaTmgvl7EO9ZGPnscV1T_qeHYxhRtOol0/7.jpg)
 #### 电影《围剿》 大陆禁片(跟据真实事件改编) 完整版「Encirclement」 English Subtitle - 根据海外真实事件改编。红朝末日，正义对邪恶展开空前围剿。
 #### 剧情：《围剿》讲述了中共外交官陈刚受命打压法轮功，但过程中被海外法轮功学员感化，­最后和妻子女儿一起成功出逃，与中共决裂的故事。
@@ -80,57 +80,57 @@
 
 ***
 
-### 8. [重生](http://pan.baidu.com/s/1qW2TOeS)
+### 8. [重生，360P普清](http://pan.baidu.com/s/1qW2TOeS)
 ![](https://public.tuk.livefilestore.com/y2pINZSY8nz2f1oqObkXpZxJ9DJC2ORLws5sTa5QTS9EgyavdOX3zGTXN3JtUYUIYEVLFAviLIOx1FzBYGvBCS0d4YyK9ABy06J-8wvt9WrYl0/1.jpg)
 #### 两个女孩的奇缘，引出一段刻骨铭心的往事。在人生的绝境中，伟大的佛法让生命获得重生。
 
 ***
 
-### 9. [善与恶](http://pan.baidu.com/s/1o6wSnP4)
+### 9. [善与恶，360P普清](http://pan.baidu.com/s/1o6wSnP4)
 ![](https://public.tuk.livefilestore.com/y2p0YRRpoB_NYh5SCy4lXO4TiZjGxW_VKe2KGUyrQPj40Bc_YVGv40rE0Yd2tbeIWTMircSme8BcAwwqaI32DJxo2vdkI9eHX-uoLdKbh_IG40/2007-6-20-070620shenzhou05.jpg)
 
 
 ***
 
-### 10.[无恨泪](http://pan.baidu.com/s/1mgn2UJQ)
+### 10.[无恨泪，360P普清](http://pan.baidu.com/s/1mgn2UJQ)
 ![](https://public.tuk.livefilestore.com/y2pS4IiWCK0zmXxoXT-Czx1q7Vv7D_mrKNCHlQwo-1xmEiud2Lhgy22BA_5_tLnIgK6L4y8sNhUT7CGL9RPOXiMKKn-ol5CysILleVJxSLw9xo/无恨泪.jpg)
-#### 電影《無恨淚》根據王玉芝自傳《穿越生死》改編。
-#### 劇情簡介
-#### 一天夜裡，王玉亭突然被幾個破門而入的警察抓走並帶到了看守所。看守所王所長脅迫王玉­亭交代罪行並放棄修鍊法輪功。王玉亭堅持所做所為都是在行使憲法賦予的公民權力。
-#### 王玉亭絕食抗爭並要求無罪釋放，被獄警和犯人野蠻灌食，折磨的死去活來之後，關進小號­。
-#### 王所長和610辦公室錢主任把王玉亭家屬找來勸說王玉亭在保證書上簽字，王玉亭把手臂­上酷刑留下的傷口給家人看，獄警怕濫用酷刑被曝光，把王玉亭帶走了。
-#### 錢主任和王所長絞盡腦汁想出了更毒辣的手段對付王玉亭，但仍沒能得逞。
-#### 一位法輪功學員被酷刑折磨至死，一位懷孕的法輪功學員被當著她丈夫的面吊刑折磨至流產­。
-#### 為了在轉化法輪功學員表彰大會上邀功，王所長以獎金為籌碼壓迫手下的獄警白萍在限期內­轉化王玉亭，白萍又用減刑為籌碼壓迫犯人阿秋轉化王玉亭。白萍查監時卻發現阿秋在煉法­輪功。
-#### 白萍開門時，一張法輪功真相光碟掉了下來。晚上，白萍又收到海外法輪功學員打來的電話­。
-#### 王玉亭十歲的女兒因思念媽媽，獨自來到看守所高牆外，卻遭遇到了610辦公室錢主任。
-#### 王玉亭絕食百天，錢主任和王所長擔心王玉亭死在看守所里給他們找麻煩，百般無奈，讓王­玉亭家屬把她接走了。
-#### 轉化法輪功表彰大會迫近，王所長決定孤注一擲，動員了所有的犯人和獄警，不惜打死幾個­法輪功學員的代價，想連夜把抓來的法輪功學員都轉化了。王所長卻在趕回看守所的路上出­了車禍。
-#### 王玉亭輾轉來到了海外，見證了法輪功在海外廣為洪傳和全世界反迫害的壯舉。
+#### 电影《无恨泪》根据王玉芝自传《穿越生死》改编。
+#### 剧情简介
+#### 一天夜里，王玉亭突然被几个破门而入的警察抓走并带到了看守所。看守所王所长胁迫王玉­亭交代罪行并放弃修炼法轮功。王玉亭坚持所做所为都是在行使宪法赋予的公民权力。
+#### 王玉亭绝食抗争并要求无罪释放，被狱警和犯人野蛮灌食，折磨的死去活来之后，关进小号­。
+#### 王所长和610办公室钱主任把王玉亭家属找来劝说王玉亭在保证书上签字，王玉亭把手臂­上酷刑留下的伤口给家人看，狱警怕滥用酷刑被曝光，把王玉亭带走了。
+#### 钱主任和王所长绞尽脑汁想出了更毒辣的手段对付王玉亭，但仍没能得逞。
+#### 一位法轮功学员被酷刑折磨至死，一位怀孕的法轮功学员被当着她丈夫的面吊刑折磨至流产­。
+#### 为了在转化法轮功学员表彰大会上邀功，王所长以奖金为筹码压迫手下的狱警白萍在限期内­转化王玉亭，白萍又用减刑为筹码压迫犯人阿秋转化王玉亭。白萍查监时却发现阿秋在炼法­轮功。
+#### 白萍开门时，一张法轮功真相光盘掉了下来。晚上，白萍又收到海外法轮功学员打来的电话­。
+#### 王玉亭十岁的女儿因思念妈妈，独自来到看守所高墙外，却遭遇到了610办公室钱主任。
+#### 王玉亭绝食百天，钱主任和王所长担心王玉亭死在看守所里给他们找麻烦，百般无奈，让王­玉亭家属把她接走了。
+#### 转化法轮功表彰大会迫近，王所长决定孤注一掷，动员了所有的犯人和狱警，不惜打死几个­法轮功学员的代价，想连夜把抓来的法轮功学员都转化了。王所长却在赶回看守所的路上出­了车祸。
+#### 王玉亭辗转来到了海外，见证了法轮功在海外广为洪传和全世界反迫害的壮举。
 
 ***
 
-### 11. [费城国际电影节最高奖<沙尘暴>](http://pan.baidu.com/s/1mg0uhCG)
+### 11. [费城国际电影节最高奖<沙尘暴>，360P普清](http://pan.baidu.com/s/1mg0uhCG)
 ![](https://public.tuk.livefilestore.com/y2p3DfLnumxuwmEksyNjgT5_qvTgmFbbYsLBGVE2FCx79Cubhj-t14LUnKh1sQ2nmRCOm4Bd0Ncl9wvMf4l6Krw2YfL_YDgm1bF-lEJniLQNd8/2.jpg)
 
 ***
 
-### 12. [你是风筝我是线](http://pan.baidu.com/s/1o69d5bk)
+### 12. [你是风筝我是线，360P普清](http://pan.baidu.com/s/1o69d5bk)
 ![](https://public.tuk.livefilestore.com/y2pkg1s0OwJoIyo8EdOFTXYVjeXK5bfoMlD6kL17sKtLs5dFG_10h2YQsQBRNKcvnnoHRjk3ECvZOFA-m_W7NVRZWt4LmE5V6Vhhb42FbjwTW4/1.PNG)
 
 ***
 
-### 13. [轮回](http://pan.baidu.com/s/1i37lOyT)
+### 13. [轮回，360P普清](http://pan.baidu.com/s/1i37lOyT)
 ![](https://public.tuk.livefilestore.com/y2peAlRmROJBI4igk4QMRTI4h7rscz1Q71VRLNCo38RSRzPUBSmPIDHrCWX-4VqvT2B3CXQZ2jDwQ8Bm_LOdN9bIOCeLgmohNOnYZwOJWVXqP4/1.jpg)
 
 ***
 
-### 14. [选择](http://pan.baidu.com/s/1mgMEMaW)
+### 14. [选择，360P普清](http://pan.baidu.com/s/1mgMEMaW)
 ![](https://public.tuk.livefilestore.com/y2pcJ-Lq_CGcQ9s6rPgbSpCQPk9CFupviGqwht14RuSQwrAbP5dyrgNh7s0czDbRIlJkTDMNQcxkSqdXHbty162CkC2Jx0ramYVDV_Av_41yKA/p2062161a857964689.jpg)
 
 ***
 
-### 15. [永远](http://pan.baidu.com/s/1kTBl6jd)
+### 15. [永远，360P普清](http://pan.baidu.com/s/1kTBl6jd)
 ![](https://public.tuk.livefilestore.com/y2pS9I8pFCAx194PVWi_oC6KO62e3lIDLoheIVZpwYHrEwFuGuSrHWBl4a3zlon8PmU1AF-osfinEXe1WIVEAhOXmSETbbQqh_8W-gzCzpNYPY/1.jpg)
 
 ***
@@ -141,7 +141,7 @@
 
 ***
 
-### 8. [小太妹今昔](http://pan.baidu.com/s/1sjnYGtZ)
+### 8. [小太妹今昔，360P普清](http://pan.baidu.com/s/1sjnYGtZ)
 ![](https://public.tuk.livefilestore.com/y2pOXkQLXGFKOtSbXwGyUCk5whJRudW1LoovYXT6S1Hn4ba1e31rfzyBAuYVPfcFmfhvwpn3b1-s_qvqAPj9en0biX9jPvPoyBM9JjlSkXviBo/2.jpg)
 
 
