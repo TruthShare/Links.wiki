@@ -141,11 +141,6 @@
 
 ***
 
-### 8. [重生](http://pan.baidu.com/s/1nt8z9Qp)
-![](https://public.tuk.livefilestore.com/y2pp9RVv9XniDf7175oKDvs_g_71DKzadIsYkNXcN20QlioJRRk6ObG5LV4K9HeWKeWa88O7DY4teTPuacm1sZa9dDNDaJFnNNf7RKnPLcuU-s/1.jpg)
-
-***
-
 ### 8. [小太妹今昔](http://pan.baidu.com/s/1sjnYGtZ)
 ![](https://public.tuk.livefilestore.com/y2pOXkQLXGFKOtSbXwGyUCk5whJRudW1LoovYXT6S1Hn4ba1e31rfzyBAuYVPfcFmfhvwpn3b1-s_qvqAPj9en0biX9jPvPoyBM9JjlSkXviBo/2.jpg)
 
