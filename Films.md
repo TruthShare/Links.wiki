@@ -1,5 +1,5 @@
 # **电影纪实**
-### 1.[角逐奥斯卡影片 《自由中国》](http://pan.baidu.com/s/10E6ia)
+### 1.[角逐奥斯卡影片——《自由中国》](http://pan.baidu.com/s/10E6ia)
 ![](https://public.dm1.livefilestore.com/y2pyQ31nSWtqcee_9FIGY3etkJDlH2_yyD3dq4fhnwxV1oJMyxNT4Ngla4_Zidd9441oflroTohE8ojumdgl7ToYkBnYnY5UicWywstgFKqwgU/FreeChina_webposter%281%29.jpg)
 #### “扣人心弦的故事，震撼人心的讲述”——《纽约时报》(2013年6月6日)
 #### 只因一个相同的信念，一个生活在北京的女人同一个生活在纽约的男人，他们的命运无可避免的纠结在一起…
