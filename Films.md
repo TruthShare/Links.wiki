@@ -149,4 +149,4 @@
 ***
 
 ### 8. [教授与梁总的故事](http://pan.baidu.com/s/1pJ9b49t)
-![](https://public.tuk.livefilestore.com/y2pOXkQLXGFKOtSbXwGyUCk5whJRudW1LoovYXT6S1Hn4ba1e31rfzyBAuYVPfcFmfhvwpn3b1-s_qvqAPj9en0biX9jPvPoyBM9JjlSkXviBo/2.jpg)
+![]
