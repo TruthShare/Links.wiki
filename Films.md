@@ -1,32 +1,32 @@
 # **电影纪实**
-### 1.自由中国   影片完善中
+### 1.[角逐奥斯卡，获奖影片《自由中国》](http://pan.baidu.com/s/10E6ia)
 ![](https://public.dm1.livefilestore.com/y2pyQ31nSWtqcee_9FIGY3etkJDlH2_yyD3dq4fhnwxV1oJMyxNT4Ngla4_Zidd9441oflroTohE8ojumdgl7ToYkBnYnY5UicWywstgFKqwgU/FreeChina_webposter%281%29.jpg)
-#### “扣人心弦的故事，震撼人心的講述”——《紐約時報》(2013年6月6日)
-#### 只因一個相同的信念，一個生活在北京的女人同一個生活在紐約的男人，他們的命運無可避免的糾結在一起…
-#### 國際影展得獎作品：【自由中國:有勇氣信仰】訴說著一位身為前共產黨員的美麗善良母親曾錚的故事。她如同其他中國大陸超過7千萬的人們一樣，信仰著融合了佛家及道家的一個古老修煉法門。突然有一天中共宣佈這個信仰不合法，徹底打亂了她平靜的生活。網路警察通過攔劫了一封電子郵件，曾女士因此榔檔入獄。在承受肉體和精神雙重折磨之際，她必須在兩難之中抉擇：是否需要堅持立場，繼續在獄中受苦；或者立刻宣佈放棄信仰，才能有機會逃離監獄，將她的故事公諸於世並可與家人團聚？在世界之遙的另一邊，另一個主角李祥春博士希望盡他一己之力，藉由在省電視台插播真相影帶，以幫助制止中國大陸對法輪功修煉者的無辜迫害。結果他到了中國就被逮捕，並被中共當局非法判刑勞改三年，他在勞教所時被強迫做奴役工作，做的眾多商品中，其中竟然包括幫美國知名零售店霍默•辛普森（Homer Simpson）代工製作拖鞋。
-#### 隨著中國境內每年有超過10萬件示威抗爭衝突，政治醜聞不斷浮出檯面，以及良心犯被迫奴役工作，甚至被活體摘取器官等最禁忌隱晦的種族滅絕議題被暴光；此紀錄片適時深刻揭露了統治高層利用在醫療上向西方謀取最醜陋冷血的圖利真相。本電影同時突出了網路技術是如何正在幫助超過13億的中國人，及全球其他受高壓統制地區的民眾獲得自由的希望。
-#### 【自由中國】 是新唐人電視台和World2Be製作公司聯合製作
-#### 至今已在戲院上映的城市（美國）：加利福尼亞州Laemmle 音樂廳，比佛利山莊（2013年，5月31日至6月6日）；紐約Quad電影院（2013年，6月7日至6月20日）和透過Landmark劇院於2013年6月25日在美國共同上映的10個市（亞特蘭大，波士頓，芝加哥，休斯頓，丹佛，費城，舊金山，西雅圖，華盛頓和聖路易斯。 ）
-#### 戲院上映公關： www.MurphyPR.com
-#### 在世界各地超過700個私人放映會，包括…
-#### 英國議會（ 2013年7月1日）
-#### 歐洲議會，布魯塞爾（ 2013年3月27日）
-#### 倫敦經濟大學（ 2013年3月20日）
-#### 谷歌總部（ 2013年1月24日）
-#### 以色列議會（ 2103年4月24日）
-#### 美國國會（ 2012年9月20日）
-#### 美國哲學學會（ 2012年5月16日）
-#### 影片中的受訪者：
-#### 曾錚， 前中國共產黨員，「見證歷史：一個中國女人為自由而戰」的最佳暢銷書作家
-#### 李祥春博士：美籍中國商人，勞教所的倖存者
-#### Hon. David Kilgour, 前加拿大太平洋亞洲地區事務國務大臣
-#### Rep. Chris Smith, 美國國會議員，美國國會中國事務執行委員會主席
-#### Ethan Gutmann, 「正在失去新中國(Losing The New China)」作者，及華爾街亞洲日報寫稿作家
-#### （這部電影是英文原聲，中英字幕，並且在2013年底已提供超過20種語言字幕的版本）
+#### “扣人心弦的故事，震撼人心的讲述”——《纽约时报》(2013年6月6日)
+#### 只因一个相同的信念，一个生活在北京的女人同一个生活在纽约的男人，他们的命运无可避免的纠结在一起…
+#### 国际影展得奖作品：【自由中国:有勇气信仰】诉说着一位身为前共产党员的美丽善良母亲曾铮的故事。她如同其它中国大陆超过7千万的人们一样，信仰着融合了佛家及道家的一个古老修炼法门。突然有一天中共宣布这个信仰不合法，彻底打乱了她平静的生活。网络警察通过拦劫了一封电子邮件，曾女士因此榔档入狱。在承受肉体和精神双重折磨之际，她必须在两难之中抉择：是否需要坚持立场，继续在狱中受苦；或者立刻宣布放弃信仰，才能有机会逃离监狱，将她的故事公诸于世并可与家人团聚？在世界之遥的另一边，另一个主角李祥春博士希望尽他一己之力，藉由在省电视台插播真相影带，以帮助制止中国大陆对法轮功修炼者的无辜迫害。结果他到了中国就被逮捕，并被中共当局非法判刑劳改三年，他在劳教所时被强迫做奴役工作，做的众多商品中，其中竟然包括帮美国知名零售店霍默•辛普森（Homer Simpson）代工制作拖鞋。
+#### 随着中国境内每年有超过10万件示威抗争冲突，政治丑闻不断浮出台面，以及良心犯被迫奴役工作，甚至被活体摘取器官等最禁忌隐晦的种族灭绝议题被暴光；此纪录片适时深刻揭露了统治高层利用在医疗上向西方谋取最丑陋冷血的图利真相。本电影同时突出了网络技术是如何正在帮助超过13亿的中国人，及全球其它受高压统制地区的民众获得自由的希望。
+#### 【自由中国】 是新唐人电视台和World2Be制作公司联合制作
+#### 至今已在戏院上映的城市（美国）：加利福尼亚州Laemmle 音乐厅，比佛利山庄（2013年，5月31日至6月6日）；纽约Quad电影院（2013年，6月7日至6月20日）和透过Landmark剧院于2013年6月25日在美国共同上映的10个市（亚特兰大，波士顿，芝加哥，休斯顿，丹佛，费城，旧金山，西雅图，华盛顿和圣路易斯。 ）
+#### 戏院上映公关： www.MurphyPR.com
+#### 在世界各地超过700个私人放映会，包括…
+#### 英国议会（ 2013年7月1日）
+#### 欧洲议会，布鲁塞尔（ 2013年3月27日）
+#### 伦敦经济大学（ 2013年3月20日）
+#### 谷歌总部（ 2013年1月24日）
+#### 以色列议会（ 2103年4月24日）
+#### 美国国会（ 2012年9月20日）
+#### 美国哲学学会（ 2012年5月16日）
+#### 影片中的受访者：
+#### 曾铮， 前中国共产党员，「见证历史：一个中国女人为自由而战」的最佳畅销书作家
+#### 李祥春博士：美籍中国商人，劳教所的幸存者
+#### Hon. David Kilgour, 前加拿大太平洋亚洲地区事务国务大臣
+#### Rep. Chris Smith, 美国国会议员，美国国会中国事务执行委员会主席
+#### Ethan Gutmann, 「正在失去新中国(Losing The New China)」作者，及华尔街亚洲日报写稿作家
+#### （这部电影是英文原声，中英字幕，并且在2013年底已提供超过20种语言字幕的版本）
 
 ***
 
-### [1. 蕃薯大俠 Brave yam 720P高清](http://pan.baidu.com/s/1mg9MV36)
+### [2. 蕃薯大俠 Brave yam 720P高清](http://pan.baidu.com/s/1mg9MV36)
 ![](https://public.tuk.livefilestore.com/y2poOz58oqbqSK5Ij8pBXd3pR3I3cLeJF2PMqy75KDc2STL0WFwdsNmlLk3hd2J5de4cTWi4Oh2feYDPVZXXWp_M7WaKofGkd4QmU2dyXNa-44/1.PNG)
 #### 很久很久以前......
 #### 中土大地本來是一片欣欣向榮，百花齊放。
@@ -36,14 +36,14 @@
 
 ***
 
-### 2.震撼  完善中
+### 3.[震撼](http://pan.baidu.com/s/1sj6V59r)
 ![](https://public.tuk.livefilestore.com/y2pX5RIqtPEV8kfAG3u949X-FdMjDJo3Sa44rTvZYvdbb1XOpHZuUs5hozjsVJvFnHfYELpUe1xlzojzEJzuueORLRY50xJKGlSPN3NLtaA63Q/2006-10-24-zhenhan11.jpg)
 
 #### 这是一个真实的故事。这部电影没有眩目的视觉特效，没有强大的明星阵容，有的只是那些无名的，永远不可能成为这个社会的焦点的普通百姓。可是，只要走过那段岁月的人们，看过这部影片，都会流下眼泪。为什么？因为那就是曾经发生在我们身边的故事，那段艰难的日日夜夜的真实。
 
 ***
 
-### 3.[机缘 Destined 720p高清](http://pan.baidu.com/s/1sjK2ilB)
+### 4.[机缘 Destined 720p高清](http://pan.baidu.com/s/1sjK2ilB)
 ![](https://public.tuk.livefilestore.com/y2psNUom8ywvxReg1__CR21TOoeHASJ_xQfRhbRSeMQGHYq4FivyKr7MMeiu9XzajyiUfxO3_LYhBNfl5ZztbCJ6-AYRT1qv7vYIdjlgJaAB28/1.jpg)
 #### 问世间情为何物？直教生死相许？升华与传说，理性和情感，烂漫与现实，平凡与神迹..­....尽在此片。
 #### 我喜欢看这部电影"机缘"。虽然不认识那些演员，但我认为他们的­演技很自然。在众多美丽的演员中, 他们看起来很新鲜， 为华人娱乐圈引进新的气息。
@@ -52,7 +52,7 @@
 
 ***
 
-### 4. [龙缘 Dragon Tie 360P](http://pan.baidu.com/s/1o6AyP1S)
+### 5. [龙缘 Dragon Tie 360P](http://pan.baidu.com/s/1o6AyP1S)
 ![](https://public.tuk.livefilestore.com/y2pUeiXr3FaHt735c5O2zdAWs64rAlVZQ7f6onZ5pruqhxJLYYBWKSqdOkVsBQlay2ruderNxYRXGKq77QlaG5HTTai227I7wI1Ifp6xB2INtU/龙缘中的主人公.jpg)
 #### “法轮大法来自于你们中国那块土地和中华民族博大精深而又美好的文化。如果没有他，我不会是今天这样一个人的。带着最深的敬意，我踏上了你们的国土，为了你们而支持真理。我希望我这一副外族的面孔和纯净的心能够唤起你们心中依然存在的善良。”
 #### —— 多尔奈基（Zenon .A. Dolnyckyj），加拿大
@@ -60,13 +60,13 @@
 
 ***
 
-### 5. [浪子奇缘 720P](http://pan.baidu.com/s/1i387mgl)
+### 6. [浪子奇缘 720P](http://pan.baidu.com/s/1i387mgl)
 ![](http://r.photo.store.qq.com/psb?/V10F88Oq2qCw3y/yckAVkg0sHOSQsKUpIPLr31qjhqBORBK21nTu7pnusw!/o/dOWosjUMJwAA&bo=AASAAv4EHwMDAEU!)
 #### 《浪子奇缘》基于发生在中国的真实故事改编，影片讲述了一名平常百姓家的小浪荡子，同­时也是一家人的命根和希望，他的奇遇牵动了全家人的心，也改变了全家人的未来。
 
 ***
 
-### 6. 围剿
+### 7. [围剿](http://pan.baidu.com/s/1ntiHiFB)
 ![](https://public.tuk.livefilestore.com/y2p-unHGqgCQ0g2WuQ5wTWivLgu98B91gTGx7UXU9n4kmBmJPiXnT2-UhNu83PDHPBw-4KjnEwwlRQaTmgvl7EO9ZGPnscV1T_qeHYxhRtOol0/7.jpg)
 #### 電影《圍剿》 大陸禁片(跟據真實事件改編) 完整版「Encirclement」 English Subtitle - 根據海外真實事件改編。紅朝末日，正義對邪惡展開空前圍剿。
 #### 劇情：《圍剿》講述了中共外交官陳剛受命打壓法輪功，但過程中被海外法輪功學員感化，­最後和妻子女兒一起成功出逃，與中共決裂的故事。
@@ -80,19 +80,19 @@
 
 ***
 
-### 7. 重生
+### 8. [重生](http://pan.baidu.com/s/1qW2TOeS)
 ![](https://public.tuk.livefilestore.com/y2pINZSY8nz2f1oqObkXpZxJ9DJC2ORLws5sTa5QTS9EgyavdOX3zGTXN3JtUYUIYEVLFAviLIOx1FzBYGvBCS0d4YyK9ABy06J-8wvt9WrYl0/1.jpg)
 #### 两个女孩的奇缘，引出一段刻骨铭心的往事。在人生的绝境中，伟大的佛法让生命获得重生。
 
 ***
 
-### 8. 善与恶
+### 9. [善与恶](http://pan.baidu.com/s/1o6wSnP4)
 ![](https://public.tuk.livefilestore.com/y2p0YRRpoB_NYh5SCy4lXO4TiZjGxW_VKe2KGUyrQPj40Bc_YVGv40rE0Yd2tbeIWTMircSme8BcAwwqaI32DJxo2vdkI9eHX-uoLdKbh_IG40/2007-6-20-070620shenzhou05.jpg)
-#### 完善中
+
 
 ***
 
-### 9.无恨泪
+### 10.[无恨泪](http://pan.baidu.com/s/1mgn2UJQ)
 ![](https://public.tuk.livefilestore.com/y2pS4IiWCK0zmXxoXT-Czx1q7Vv7D_mrKNCHlQwo-1xmEiud2Lhgy22BA_5_tLnIgK6L4y8sNhUT7CGL9RPOXiMKKn-ol5CysILleVJxSLw9xo/无恨泪.jpg)
 #### 電影《無恨淚》根據王玉芝自傳《穿越生死》改編。
 #### 劇情簡介
@@ -110,4 +110,48 @@
 
 ***
 
-### 更多影片完善中。。。。
+### 11. [费城国际电影节最高奖<沙尘暴>](http://pan.baidu.com/s/1mg0uhCG)
+![](https://public.tuk.livefilestore.com/y2p3DfLnumxuwmEksyNjgT5_qvTgmFbbYsLBGVE2FCx79Cubhj-t14LUnKh1sQ2nmRCOm4Bd0Ncl9wvMf4l6Krw2YfL_YDgm1bF-lEJniLQNd8/2.jpg)
+
+***
+
+### 12. [你是风筝我是线](http://pan.baidu.com/s/1o69d5bk)
+![](https://public.tuk.livefilestore.com/y2pkg1s0OwJoIyo8EdOFTXYVjeXK5bfoMlD6kL17sKtLs5dFG_10h2YQsQBRNKcvnnoHRjk3ECvZOFA-m_W7NVRZWt4LmE5V6Vhhb42FbjwTW4/1.PNG)
+
+***
+
+### 13. [轮回](http://pan.baidu.com/s/1i37lOyT)
+![](https://public.tuk.livefilestore.com/y2peAlRmROJBI4igk4QMRTI4h7rscz1Q71VRLNCo38RSRzPUBSmPIDHrCWX-4VqvT2B3CXQZ2jDwQ8Bm_LOdN9bIOCeLgmohNOnYZwOJWVXqP4/1.jpg)
+
+***
+
+### 14. [选择](http://pan.baidu.com/s/1mgMEMaW)
+![](https://public.tuk.livefilestore.com/y2pcJ-Lq_CGcQ9s6rPgbSpCQPk9CFupviGqwht14RuSQwrAbP5dyrgNh7s0czDbRIlJkTDMNQcxkSqdXHbty162CkC2Jx0ramYVDV_Av_41yKA/p2062161a857964689.jpg)
+
+***
+
+### 15. [永远](http://pan.baidu.com/s/1kTBl6jd)
+![](https://public.tuk.livefilestore.com/y2pS9I8pFCAx194PVWi_oC6KO62e3lIDLoheIVZpwYHrEwFuGuSrHWBl4a3zlon8PmU1AF-osfinEXe1WIVEAhOXmSETbbQqh_8W-gzCzpNYPY/1.jpg)
+
+***
+
+### 15、[生命的意义：三则小故事](http://pan.baidu.com/s/1eQtKMcE)
+![]
+(https://public.tuk.livefilestore.com/y2pejrCOEcfnKTwjyvbdJgQdqLTTX7uSwNvfZcVXZvfH56iINm84l5wLPxm7397A6clt29fEGfOrcRaH1cNQ7VKaMFLiZrPPWqIA_bXr3Wlmo8/2007-6-20-070620shenzhou07.jpg)
+
+***
+
+### 8. [重生](http://pan.baidu.com/s/1nt8z9Qp)
+![](https://public.tuk.livefilestore.com/y2pp9RVv9XniDf7175oKDvs_g_71DKzadIsYkNXcN20QlioJRRk6ObG5LV4K9HeWKeWa88O7DY4teTPuacm1sZa9dDNDaJFnNNf7RKnPLcuU-s/1.jpg)
+
+***
+
+### 8. [小太妹今昔](http://pan.baidu.com/s/1sjnYGtZ)
+![](https://public.tuk.livefilestore.com/y2pOXkQLXGFKOtSbXwGyUCk5whJRudW1LoovYXT6S1Hn4ba1e31rfzyBAuYVPfcFmfhvwpn3b1-s_qvqAPj9en0biX9jPvPoyBM9JjlSkXviBo/2.jpg)
+
+
+
+***
+
+### 8. [教授与梁总的故事](http://pan.baidu.com/s/1pJ9b49t)
+![](https://public.tuk.livefilestore.com/y2pOXkQLXGFKOtSbXwGyUCk5whJRudW1LoovYXT6S1Hn4ba1e31rfzyBAuYVPfcFmfhvwpn3b1-s_qvqAPj9en0biX9jPvPoyBM9JjlSkXviBo/2.jpg)
