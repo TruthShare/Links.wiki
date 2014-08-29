@@ -73,7 +73,7 @@
 ![](https://public.dm1.livefilestore.com/y2pYiA73GSZFE_caQ1bIvwZUdCJDOXD1Xtivgxe0nmyJnFTRRyr5sQsgV4OK8E0edl07POoO27D9o2Wl1cfuFX4XQotaM4ivZenanafRRsykZI/kevin.jpg)
 
 Kevin 生于1964年，于北京大学物理系毕业后，来到美国弗吉尼亚大学攻读物理博士，又跟随佛罗里达州迈阿密大学的一位导师学习海洋物理，然后又到加州大学伯克利分校学习了生物物理。在探索了许多不同学科，掌握了大量普通人无法掌握的科学知识后，Kevin 于1999年开始修炼法轮大法。作为一个学习了现代科学的，具有科学思想的人为什么会来学习法轮功呢？听过 Kevin 讲述自己的经历后，朋友们也许会得出自己的答案。
-#### `永恒的电波`
+#### [`永恒的电波`](http://cunzhen12.duapp.com/zhen/yhddb-mp4.html)
 ![](https://public.dm1.livefilestore.com/y2pBXd88gCSbLTiXz37hIgABGJT4Ln5xxTF7jReNwlmYm6nY-p5y9OTuQycQ-kfXQjbBh9HwPb9_SXLiRaTDGD0ympoW8Y_CDl3Ny1IBjfqN2Q/9.jpg)
 
 “8条鲜活的生命，15个人的青春，成百上千个家庭的幸福，换取了这整整50分钟的真相，而这50分钟的真相，从此再不会从长春人的心中抹去……”
