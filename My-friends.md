@@ -77,7 +77,7 @@ Kevin 生于1964年，于北京大学物理系毕业后，来到美国弗吉尼�
 ![](https://public.dm1.livefilestore.com/y2pBXd88gCSbLTiXz37hIgABGJT4Ln5xxTF7jReNwlmYm6nY-p5y9OTuQycQ-kfXQjbBh9HwPb9_SXLiRaTDGD0ympoW8Y_CDl3Ny1IBjfqN2Q/9.jpg)
 
 “8条鲜活的生命，15个人的青春，成百上千个家庭的幸福，换取了这整整50分钟的真相，而这50分钟的真相，从此再不会从长春人的心中抹去……”
-#### `愿把众生托在手心上`
+#### [`愿把众生托在手心上`](https://storage.live.com/items/6E4DD69B11AA9B18!226?.mp3)
 ![](https://public.dm1.livefilestore.com/y2p1KfrvpemMHfzS8KDa8qUnVmKi-DWunTVPm0Z6rQk6I2tmR-NE7B5E4_LdmE7Yh5Mgw9GHj3HUzt1AEtDtLv_sml33B6Ax5PnD6wSHPwoNgE/0.jpg)
 
 “名声最坏的恶警王某居然给我回信了，并问我是谁。这一问让我想起了往事，想起她对我们很多同修的酷刑迫害。我便问自己：恨她吗？假如灾难来临，假如眼见她掉進水火之中了，还会拉她上来吗？只这样一想，大法弟子的“慈悲”油然而生。于是调整好心态，专门给她写了一封劝善信发过去。那一刻，我对她几年的怨恨荡然无存，唯有对一个作恶多端的生命的担心和可怜。而在发短信的当晚，我梦见她在我面前落泪了……”
