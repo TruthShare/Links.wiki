@@ -29,6 +29,7 @@
 
 #### [`活摘器官黑幕`](http://aczoor.uni.me/aczoor/hosting/ssgx_organharvest.mp4)
 ![](https://public.dm1.livefilestore.com/y2pppcHkGH7hmsumZPErvQh9T2MEW0M4mNHeipTgLrAt17tOiJw3NUjpgJYOvDU5FxZfJwkHlUc-02FoTOL4WgH3HpCI528fSMv5VQUSLldBpc/a5-2.jpg)
+
 加拿大前亚太司司长、着名国际人权律师大卫•乔高（David Kilgour）和加拿大著名人权律师麦塔斯（David Matas）合作调查报告《血淋淋的器官摘取》，收集了能够证明指控的几十类证据。
 #### [`四·二五中南海上访真相`](http://aczoor.uni.me/aczoor/hosting/fytdx_fengyu_384x288.mp4)
 ![](https://public.dm1.livefilestore.com/y2pQNLwz6MJvnvZ-V7lDJnSrHKF1Q4XCzUZR9Q28ju248VXAhYzhjiwVsL6QDBLwKxLB6eQONaNgQvVQ5HPe0SW6Ms6x7_cBikyYiyLqI-2XDM/12.jpg)
