@@ -1,7 +1,7 @@
 # **神韵奇观**
 
-#### 视频下载：[`神韵奇观`](http://pan.baidu.com/s/1o6DNtCA)解压密码123
-#### 在线视频：[`神韵音乐`](http://zxnews01.duapp.com/zhen-news/shenyunyy.htm)[`神韵2015`](http://u1.ipernity.com/45/48/57/34864857.55b9d0ce.480.mp4)[`神韵交响乐`](http://u1.ipernity.com/45/48/69/34864869.531ca3d7.480.mp4)[`林肯艺术中心`](http://u1.ipernity.com/45/49/53/34864953.21842f7c.480.mp4)
+#### 视频下载：[`神韵奇观`](http://pan.baidu.com/s/1o6DNtCA)（解压密码123）
+#### 在线视频：[`神韵音乐`](http://zxnews01.duapp.com/zhen-news/shenyunyy.htm)|[`神韵2015`](http://u1.ipernity.com/45/48/57/34864857.55b9d0ce.480.mp4)|[`神韵交响乐`](http://u1.ipernity.com/45/48/69/34864869.531ca3d7.480.mp4)|[`林肯艺术中心`](http://u1.ipernity.com/45/49/53/34864953.21842f7c.480.mp4)
 ####  在线图文：[`一场惊世绝美，将世界彻底改变`](http://user.qzone.qq.com/2966385407/blog/1409842382)
 
 ***
