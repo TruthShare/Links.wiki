@@ -2,6 +2,7 @@
 
 ### 视频下载：[`神韵奇观`解压密码123](http://pan.baidu.com/s/1o6DNtCA)
 ### 在线音乐：[`神韵音乐`](http://zxnews01.duapp.com/zhen-news/shenyunyy.htm)
+### 在线图文：[`一场惊世绝美，将世界彻底改变`](http://user.qzone.qq.com/2966385407/blog/1409842382)
 ### `“神创造的人类，所能创造出的最高最好的艺术！”`
 ![神韵2014](https://public.dm1.livefilestore.com/y2pP38mALzrBBrC54aGmuRF3emleE6zN4SCXO6qWYAB63jC_xtOiPQs7nZ5NY0baKayIgHnUDo7d7OdA0W9ZpsvQHBeomv5KfRTSmSPXQkNPZY/22.png)
 ### `“我来这家以我名字命名的剧院看秀有四十五年了，但从来没有见过（神韵）这样的演出。我喜欢神韵的服装、充满活力舞蹈赏心悦目、演员技巧高超；西方古典与中国乐器相结合，神韵音乐很舒缓；美丽如画的天幕背景，我不熟悉这种美好的艺术形式，但是绝对度过了一个非常美妙的夜晚。令我心情愉快，我被迷住了，我想未来能了解更多。我相信神韵是中国传统的表现，我也知道在中国却看不到。我爱中国传统古典舞蹈的风格，我希望在未来看到更多这样的舞蹈。”`
