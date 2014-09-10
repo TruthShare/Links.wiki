@@ -2,7 +2,8 @@
 
 #### 视频下载：[`神韵奇观`](http://pan.baidu.com/s/1o6DNtCA)（解压密码123）
 #### 在线视频：[`神韵音乐`](http://zxnews01.duapp.com/zhen-news/shenyunyy.htm)
-####  在线图文：[`一场惊世绝美，将世界彻底改变`](http://user.qzone.qq.com/2966385407/blog/1409842382)
+#### 网站直连：[`神韵购物`](https://shop.shenyun.com/)
+#### 在线图文：[`一场惊世绝美，将世界彻底改变`](http://user.qzone.qq.com/2966385407/blog/1409842382)
 
 ***
 
