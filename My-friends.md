@@ -91,7 +91,7 @@ Kevin 生于1964年，于北京大学物理系毕业后，来到美国弗吉尼�
 
 ——世界第六、纽约第一大富豪大卫·寇克（David H. Koch）
 
-#### `中国的良心`
+#### [`中国的良心`](http://mjzytdx.duapp.com/cykj.html)
 ![](https://public.dm1.livefilestore.com/y2pJkMRoxm0n9lCiaw_6JJu62arQFtFaSrSVUl9ew7OqLF6_JPfJd-UlZDsb_1LBH5VzOOAD4jx6ZtoMDWn9VuNkSyeN7w5yW1-YJs7a1TUcHg/22.jpg)
 
 高律师在这封致胡温的公开信中，记录了他对法轮功学员亲自调查而获得的第一手材料，其中包括了大量骇人听闻的迫害细节，其残忍程度是足以让每一个具有血肉之躯的人的心灵煎熬。我不知道高律师是怎样艰难地完成了这封信，但我们知道高律师因曝光这些资料被数次抓捕，至今被关在监狱。高律师为讲出真相付出了常人难以想象的代价，希望朋友能从这位良心律师留下的这篇文字中，看到一个和谐媒体上看不到的真实。
