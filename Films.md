@@ -1,5 +1,5 @@
 # **电影纪实**
-### 1.[角逐奥斯卡影片——《自由中国》](http://pan.baidu.com/s/10E6ia)
+### 1.[角逐奥斯卡影片——《自由中国》](http://pan.baidu.com/s/1jGiilbo)
 ![](https://public.dm1.livefilestore.com/y2pyQ31nSWtqcee_9FIGY3etkJDlH2_yyD3dq4fhnwxV1oJMyxNT4Ngla4_Zidd9441oflroTohE8ojumdgl7ToYkBnYnY5UicWywstgFKqwgU/FreeChina_webposter%281%29.jpg)
 #### “扣人心弦的故事，震撼人心的讲述”——《纽约时报》(2013年6月6日)
 #### 只因一个相同的信念，一个生活在北京的女人同一个生活在纽约的男人，他们的命运无可避免的纠结在一起…
@@ -26,7 +26,7 @@
 
 ***
 
-### [2. 蕃薯大俠 Brave yam 720P高清](http://pan.baidu.com/s/1mg9MV36)
+### [2. 蕃薯大俠 Brave yam 720P高清](http://pan.baidu.com/s/1jG5OKcu)
 ![](https://public.tuk.livefilestore.com/y2poOz58oqbqSK5Ij8pBXd3pR3I3cLeJF2PMqy75KDc2STL0WFwdsNmlLk3hd2J5de4cTWi4Oh2feYDPVZXXWp_M7WaKofGkd4QmU2dyXNa-44/1.PNG)
 #### 很久很久以前......
 #### 中土大地本來是一片欣欣向榮，百花齊放。
@@ -36,14 +36,14 @@
 
 ***
 
-### 3.[震撼 360普清](http://pan.baidu.com/s/1sj6V59r)
+### 3.[震撼 360普清](http://pan.baidu.com/s/1gdpFP9h)
 ![](https://public.tuk.livefilestore.com/y2pX5RIqtPEV8kfAG3u949X-FdMjDJo3Sa44rTvZYvdbb1XOpHZuUs5hozjsVJvFnHfYELpUe1xlzojzEJzuueORLRY50xJKGlSPN3NLtaA63Q/2006-10-24-zhenhan11.jpg)
 
 #### 这是一个真实的故事。这部电影没有眩目的视觉特效，没有强大的明星阵容，有的只是那些无名的，永远不可能成为这个社会的焦点的普通百姓。可是，只要走过那段岁月的人们，看过这部影片，都会流下眼泪。为什么？因为那就是曾经发生在我们身边的故事，那段艰难的日日夜夜的真实。
 
 ***
 
-### 4.[机缘 Destined 720p高清](http://pan.baidu.com/s/1sjK2ilB)
+### 4.[机缘 Destined 720p高清](http://pan.baidu.com/s/1qWwPack)
 ![](https://public.tuk.livefilestore.com/y2psNUom8ywvxReg1__CR21TOoeHASJ_xQfRhbRSeMQGHYq4FivyKr7MMeiu9XzajyiUfxO3_LYhBNfl5ZztbCJ6-AYRT1qv7vYIdjlgJaAB28/1.jpg)
 #### 问世间情为何物？直教生死相许？升华与传说，理性和情感，烂漫与现实，平凡与神迹..­....尽在此片。
 #### 我喜欢看这部电影"机缘"。虽然不认识那些演员，但我认为他们的­演技很自然。在众多美丽的演员中, 他们看起来很新鲜， 为华人娱乐圈引进新的气息。
@@ -52,7 +52,7 @@
 
 ***
 
-### 5. [龙缘 Dragon Tie 360P](http://pan.baidu.com/s/1o6AyP1S)
+### 5. [龙缘 Dragon Tie 360P](http://pan.baidu.com/s/1jGqVBD0)
 ![](https://public.tuk.livefilestore.com/y2pUeiXr3FaHt735c5O2zdAWs64rAlVZQ7f6onZ5pruqhxJLYYBWKSqdOkVsBQlay2ruderNxYRXGKq77QlaG5HTTai227I7wI1Ifp6xB2INtU/龙缘中的主人公.jpg)
 #### “法轮大法来自于你们中国那块土地和中华民族博大精深而又美好的文化。如果没有他，我不会是今天这样一个人的。带着最深的敬意，我踏上了你们的国土，为了你们而支持真理。我希望我这一副外族的面孔和纯净的心能够唤起你们心中依然存在的善良。”
 #### —— 多尔奈基（Zenon .A. Dolnyckyj），加拿大
@@ -60,13 +60,13 @@
 
 ***
 
-### 6. [浪子奇缘 720P](http://pan.baidu.com/s/1i387mgl)
+### 6. [浪子奇缘 720P](http://pan.baidu.com/s/1hq3kUY4)
 ![](http://r.photo.store.qq.com/psb?/V10F88Oq2qCw3y/yckAVkg0sHOSQsKUpIPLr31qjhqBORBK21nTu7pnusw!/o/dOWosjUMJwAA&bo=AASAAv4EHwMDAEU!)
 #### 《浪子奇缘》基于发生在中国的真实故事改编，影片讲述了一名平常百姓家的小浪荡子，同­时也是一家人的命根和希望，他的奇遇牵动了全家人的心，也改变了全家人的未来。
 
 ***
 
-### 7. [围剿，360P普清](http://pan.baidu.com/s/1ntiHiFB)
+### 7. [围剿，360P普清](http://pan.baidu.com/s/1bnlKqXx)
 ![](https://public.tuk.livefilestore.com/y2p-unHGqgCQ0g2WuQ5wTWivLgu98B91gTGx7UXU9n4kmBmJPiXnT2-UhNu83PDHPBw-4KjnEwwlRQaTmgvl7EO9ZGPnscV1T_qeHYxhRtOol0/7.jpg)
 #### 电影《围剿》 大陆禁片(跟据真实事件改编) 完整版「Encirclement」 English Subtitle - 根据海外真实事件改编。红朝末日，正义对邪恶展开空前围剿。
 #### 剧情：《围剿》讲述了中共外交官陈刚受命打压法轮功，但过程中被海外法轮功学员感化，­最后和妻子女儿一起成功出逃，与中共决裂的故事。
@@ -80,7 +80,7 @@
 
 ***
 
-### 8. [重生，360P普清](http://pan.baidu.com/s/1qW2TOeS)
+### 8. [重生，360P普清](http://pan.baidu.com/s/1mgyZby4)
 ![](https://public.tuk.livefilestore.com/y2pINZSY8nz2f1oqObkXpZxJ9DJC2ORLws5sTa5QTS9EgyavdOX3zGTXN3JtUYUIYEVLFAviLIOx1FzBYGvBCS0d4YyK9ABy06J-8wvt9WrYl0/1.jpg)
 #### 两个女孩的奇缘，引出一段刻骨铭心的往事。在人生的绝境中，伟大的佛法让生命获得重生。
 
@@ -92,7 +92,7 @@
 
 ***
 
-### 10.[无恨泪，360P普清](http://pan.baidu.com/s/1mgn2UJQ)
+### 10.[无恨泪，360P普清](http://pan.baidu.com/s/1dDCK61j)
 ![](https://public.tuk.livefilestore.com/y2pS4IiWCK0zmXxoXT-Czx1q7Vv7D_mrKNCHlQwo-1xmEiud2Lhgy22BA_5_tLnIgK6L4y8sNhUT7CGL9RPOXiMKKn-ol5CysILleVJxSLw9xo/无恨泪.jpg)
 #### 电影《无恨泪》根据王玉芝自传《穿越生死》改编。
 #### 剧情简介
@@ -110,12 +110,12 @@
 
 ***
 
-### 11. [费城国际电影节最高奖<沙尘暴>，360P普清](http://pan.baidu.com/s/1mg0uhCG)
+### 11. [费城国际电影节最高奖<沙尘暴>，360P普清](http://pan.baidu.com/s/1qWwjcQw)
 ![](https://public.tuk.livefilestore.com/y2p3DfLnumxuwmEksyNjgT5_qvTgmFbbYsLBGVE2FCx79Cubhj-t14LUnKh1sQ2nmRCOm4Bd0Ncl9wvMf4l6Krw2YfL_YDgm1bF-lEJniLQNd8/2.jpg)
 
 ***
 
-### 12. [你是风筝我是线，360P普清](http://pan.baidu.com/s/1o69d5bk)
+### 12. [你是风筝我是线，360P普清](http://pan.baidu.com/s/1qWx4WJa)
 ![](https://public.tuk.livefilestore.com/y2pkg1s0OwJoIyo8EdOFTXYVjeXK5bfoMlD6kL17sKtLs5dFG_10h2YQsQBRNKcvnnoHRjk3ECvZOFA-m_W7NVRZWt4LmE5V6Vhhb42FbjwTW4/1.PNG)
 
 ***
@@ -125,23 +125,23 @@
 
 ***
 
-### 14. [选择，360P普清](http://pan.baidu.com/s/1mgMEMaW)
+### 14. [选择，360P普清](http://pan.baidu.com/s/1bnkyr4F)
 ![](https://public.tuk.livefilestore.com/y2pcJ-Lq_CGcQ9s6rPgbSpCQPk9CFupviGqwht14RuSQwrAbP5dyrgNh7s0czDbRIlJkTDMNQcxkSqdXHbty162CkC2Jx0ramYVDV_Av_41yKA/p2062161a857964689.jpg)
 
 ***
 
-### 15. [永远，360P普清](http://pan.baidu.com/s/1kTBl6jd)
+### 15. [永远，360P普清](http://pan.baidu.com/s/1q5X5W)
 ![](https://public.tuk.livefilestore.com/y2pS9I8pFCAx194PVWi_oC6KO62e3lIDLoheIVZpwYHrEwFuGuSrHWBl4a3zlon8PmU1AF-osfinEXe1WIVEAhOXmSETbbQqh_8W-gzCzpNYPY/1.jpg)
 
 ***
 
-### 16、[生命的意义：三则小故事](http://pan.baidu.com/s/1eQtKMcE)
+### 16、[生命的意义：三则小故事](http://pan.baidu.com/s/1gdotX1D)
 ![]
 (https://public.tuk.livefilestore.com/y2pejrCOEcfnKTwjyvbdJgQdqLTTX7uSwNvfZcVXZvfH56iINm84l5wLPxm7397A6clt29fEGfOrcRaH1cNQ7VKaMFLiZrPPWqIA_bXr3Wlmo8/2007-6-20-070620shenzhou07.jpg)
 
 ***
 
-### 17. [小太妹今昔，360P普清](http://pan.baidu.com/s/1sjnYGtZ)
+### 17. [小太妹今昔，360P普清](http://pan.baidu.com/s/1qWv3hBA)
 ![](https://public.tuk.livefilestore.com/y2pOXkQLXGFKOtSbXwGyUCk5whJRudW1LoovYXT6S1Hn4ba1e31rfzyBAuYVPfcFmfhvwpn3b1-s_qvqAPj9en0biX9jPvPoyBM9JjlSkXviBo/2.jpg)
 
 
