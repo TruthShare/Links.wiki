@@ -1,6 +1,6 @@
 # **一曲清音天上来**
 > #### [`天音乐曲直链（流畅版）`](https://spideroak.com/share/GQZDK/999/m%3A/ebook/%E5%85%B6%E4%BB%96%E6%96%87%E6%A1%A3/%E5%A4%A9%E9%9F%B3%E4%B9%90%E6%9B%B2%E7%9B%B4%E9%93%BE%EF%BC%88%E6%B5%81%E7%95%85%E7%89%88%EF%BC%89.doc)|[`天音歌曲直链（流畅版）`](https://spideroak.com/share/GQZDK/999/m%3A/ebook/%E5%85%B6%E4%BB%96%E6%96%87%E6%A1%A3/%E5%A4%A9%E9%9F%B3%E6%AD%8C%E6%9B%B2%E7%9B%B4%E9%93%BE%EF%BC%88%E6%B5%81%E7%95%85%E7%89%88%EF%BC%89.doc)
 > #### [`天音乐曲直链（标清版）`](https://spideroak.com/share/GQZDK/999/m%3A/ebook/%E5%85%B6%E4%BB%96%E6%96%87%E6%A1%A3/%E5%A4%A9%E9%9F%B3%E4%B9%90%E6%9B%B2%E7%9B%B4%E9%93%BE.doc)|[`天音歌曲直链（标清版）`](https://spideroak.com/share/GQZDK/999/m%3A/ebook/%E5%85%B6%E4%BB%96%E6%96%87%E6%A1%A3/%E5%A4%A9%E9%9F%B3%E6%AD%8C%E6%9B%B2%E7%9B%B4%E9%8F%88.doc)
-> #### [`天音乐曲下载（标清版）`](http://pan.baidu.com/s/1ntJUrqT)|[`天音歌曲下载（标清版）`](http://pan.baidu.com/s/1mgp4iwC)
-#### [`中国古典乐曲欣赏（希望之声国际广播电台）`](http://pan.baidu.com/s/1mghwGjA)
+> #### [`天音乐曲下载（标清版）`](http://pan.baidu.com/s/1jGKbRDW)|[`天音歌曲下载（标清版）`](http://pan.baidu.com/s/1eQcQDsm)
+#### [`中国古典乐曲欣赏（希望之声国际广播电台）`](http://pan.baidu.com/s/13xkv0)
 ![](https://public.dm2302.livefilestore.com/y2pRWF_KbsEKbTNVOG35SWktjyjWzj0ktW_8NMnCHz6suze0e12a2-eeP_U9BqelgZi4m6MqK8nyea5RmJ-TCDxal4faxddq9MM-fu6uHyzj4k/9.png)
