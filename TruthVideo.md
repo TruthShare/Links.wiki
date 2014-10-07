@@ -39,7 +39,7 @@
 
 ***
 
-> ## 7.[九集电视纪录片：我们告诉未来](http://pan.baidu.com/s/1mgvBo16)
+> ## 7.[九集电视纪录片：我们告诉未来【第一、二、三集】](https://www.sendspace.com/file/knrbua)|[九集电视纪录片：我们告诉未来【第四、五、六、七集】](http://pan.baidu.com/s/1mgvBo16)|[九集电视纪录片：我们告诉未来【第八、九集】](https://www.sendspace.com/file/2u5nhp)
 ![](https://public.dm1.livefilestore.com/y2pBJch6cdvdA-td5Oqt29MGOC8lyZkAu3mUJgD7zd9eDe-5bFDoFi3IULa9c3Kzsq0EH2YETkweRXQJlU4cBXdbN77XyD37GBqFdrGQ0I-Fm0/5.jpg)
 #### 放光明电视台制作的大型历史纪录片。该片客观地讲述了法轮功的开传、洪传、到遭受到的迫害，以及到了近期，再次受到各国气功爱好者欢迎的真实历史纪录，很多镜头都是首次公开，属于非常珍贵的历史资料收藏。
 #### 该片客观地再现了许多鲜为人知的历史事实，随着江泽民等因残酷迫害法轮功在多国被起诉丑闻的曝光，该片在海外的收视率也在暴升，甚至其解说词也被海外新闻网站作为连载争相转载。
