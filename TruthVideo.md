@@ -39,27 +39,30 @@
 
 ***
 
-> ## 7.[九集电视纪录片：我们告诉未来`【第一、二、三集】`](https://www.sendspace.com/file/knrbua)|[`【第四、五、六、七集】`](https://www.sendspace.com/file/6g9bj2)|[`【第八、九集】`](https://www.sendspace.com/file/2u5nhp)
+> ## 7.九集电视纪录片：我们告诉未来
+### [`第1、2、3集`](https://www.sendspace.com/file/knrbua)|[`第4、5、6、7集`](https://www.sendspace.com/file/6g9bj2)|[`第8、9集`](https://www.sendspace.com/file/2u5nhp)
 ![](https://public.dm1.livefilestore.com/y2pBJch6cdvdA-td5Oqt29MGOC8lyZkAu3mUJgD7zd9eDe-5bFDoFi3IULa9c3Kzsq0EH2YETkweRXQJlU4cBXdbN77XyD37GBqFdrGQ0I-Fm0/5.jpg)
 #### 放光明电视台制作的大型历史纪录片。该片客观地讲述了法轮功的开传、洪传、到遭受到的迫害，以及到了近期，再次受到各国气功爱好者欢迎的真实历史纪录，很多镜头都是首次公开，属于非常珍贵的历史资料收藏。
 #### 该片客观地再现了许多鲜为人知的历史事实，随着江泽民等因残酷迫害法轮功在多国被起诉丑闻的曝光，该片在海外的收视率也在暴升，甚至其解说词也被海外新闻网站作为连载争相转载。
 
 ***
 
-> ## 8.[明慧十方](http://pan.baidu.com/s/1hqBs2tY)
+> ## 8.明慧十方
+### [`第1、2、3节`](https://www.sendspace.com/file/7azo0t)|[`第4、5、6节`](https://www.sendspace.com/file/6ay3hr)
 ![](https://public.dm1.livefilestore.com/y2pzY27SyvOMnMGtehOOP5Hb7ghMctaLl7o_SP7DWSbCV58cQlrEMtNLNvAbtDGjnmelB-YFBnh76jQc5odfHKkWPB6e35E6ikcWWp0MhPMP8c/1234%201.jpg)
 ####  明慧十方是法轮大法明慧网制作的法轮功真相节目。
 #### 第一集由中国大陆原公安部高级官员叶浩先生讲述自己所理解的修炼及法轮大法究竟是什么……；第二集由一位中国科技大学物理系的毕­业生介绍自己为何修炼法轮功；第三集的受访者是北京大学物理系的优秀毕业生Kev­in；第四集由出生于律师之家、现在纽约经­营软件公司的一位白人青年介绍自己所知道的法轮功。
 
 ***
 
-> ## 9.[六集精典纪录片：风雨天地行](http://pan.baidu.com/s/1eQ1niHs)
+> ## 9.[六集精典纪录片：风雨天地行](https://www.sendspace.com/file/x04l8r)
 ![](https://public.dm1.livefilestore.com/y2pZKEGkFMVcYyNgiR-8AAML3AFdwIisdpVJ8TZ880CTp7Epk9t9Y00toTQyhO3EDbtIpAvdL5fmfXK6-PiBT14BiYccXLhvInk5xeV6b6oPWQ/6.jpg)
 #### 这是一部由法轮功修炼者制作，和冒着生命危险传播的系列真相片。它澄清了中共在镇压法轮功的过程中制造的种种谎言，并带领观众走进这一群在腥风血雨中还坚持真、善、忍信仰的修炼者的内心世界，了解他们的所思所行。
 
 ***
 
-> ## 10.[大型历史纪录片：九评共产党](http://pan.baidu.com/s/1bnbAPND)
+> ## 10.大型历史纪录片：九评共产党
+### [`第1、2集`](https://www.sendspace.com/file/egsxs4)|[`第3、4集`](https://www.sendspace.com/file/wxv1w9)|[`第5、6集`](https://www.sendspace.com/file/dceqic)|[`第7、8集`](https://www.sendspace.com/file/6vrvwp)|[`第9集`](https://www.sendspace.com/file/i0nylr)
 ![](https://public.dm1.livefilestore.com/y2pW7j4v7J4l53PGQQ3HirZUBzFDPg8koJ2VknUwI51IyRmJpnrYoUHx_hMjpqtEzZvLSvle8JdGkQ7hQk0-lz4TC5Nzv_pmmXuBUHnVb57BRc/7.jpg)
 #### 大纪元社论《九评共产党》自2004年推出以来，迅速传遍全世界，在大陆引发了势不可挡的退党大潮。《九评》被中共列为第一禁书, 这是一本全面解读分析共产党的奇书﹗中共尽管多次下达严禁九评内部文件﹐ 但一直不敢提《九评》二字。《九评共产党》，给为祸人间一个多世纪的国际共产主义运动，特别是中国共产党盖棺论定。这是一本必将影响世界的，也是每个国人必读的著作。
 #### 这里告诉大家：《九评共产党》决不是政治宣传！他完整再现了中共对中国人民近百年的欺骗、奴役和屠杀，深刻反思了中共给中国带来的深重灾难，从各个角度揭露了中共十恶俱全的邪灵本质。共产邪灵肆虐中华，摧毁了中华古国重德向善的传统道德，强制灌输暴力血腥的革命理论，使得国人良知难现，中华大地假、恶、斗横行，正在将整个民族推向地狱的边缘。只有全民深刻反思自己，从内心深处摆脱共产邪灵的控制，中华民族才会有美好的未来。通读《九评》，肃清思想中的共产邪灵的流毒，恢复善良的本性；声明三退，抹去兽印，同时也是您在选择自救之路！
