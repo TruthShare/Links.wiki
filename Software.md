@@ -3,4 +3,5 @@
 ### [`无界浏览13.04正式版`](https://spideroak.com/share/MZSG653O/app/c%3A/fg/u1403.zip)|[`爱博电视Ver.12`](https://spideroak.com/share/MZSG653O/app/c%3A/fg/IPPOTV/iPPOTV_Setup_Ver12Build941.zip)
 ### [`安卓一点通2.7`](https://spideroak.com/share/MZSG653O/app/c%3A/fg/um2.7.apk)|[`自由门安卓版3.1`](https://spideroak.com/share/GMYTE/get/m%3A/z/soft/fgma31.apk)
 ### [`其他翻墙软件`](https://github.com/comeforu2012/truth/wiki)
+### [`划时代巨变，天机尽在新唐人（在线视频）`](http://vliveachy.tc.qq.com/vwecam.tc.qq.com/1006_f8055297e09f4f908a0c5853fdef4b38.f20.mp4)
 ![](https://public.dm2302.livefilestore.com/y2p9yga0AlaO3Gyx8nyVHw2MNh3R8yui0PO9RaOPxzJYsLK_RWQJDhBKMt2tsOqMUofYdIM03Y9ja3t7Z0c2pFYn1F0SzCwi_zY6hXoYuPh9Ys/The%20Epoch%20Times.jpg)
