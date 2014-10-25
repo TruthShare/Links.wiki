@@ -150,4 +150,9 @@
 ***
 
 ### 18. [教授与梁总的故事](https://www.sendspace.com/file/ps7rx6)
-![]
+
+
+
+***
+
+### 19. [动画《小莲》青年弟子成长的缩影](http://video.store.qq.com/vwecam.tc.qq.com/l1087s0rswi.mp4)
