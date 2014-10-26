@@ -4,7 +4,7 @@
 #### 部分演员：[`名人专访`](http://tasteoflifemag.com/category/feature)
 #### 网站直连：[`神韵购物`](https://shop.shenyun.com/)
 #### 在线图文：[`一场惊世绝美，将世界彻底改变`](http://user.qzone.qq.com/2966385407/blog/1409842382)
-#### 神韵官网：[http://zh-cn.shenyunperformingarts.org/（翻墙方可访问）](https://github.com/TruthShare/Links/wiki/Software)
+#### 神韵官网：[http://zh-cn.shenyunperformingarts.org/（翻墙访问）](https://github.com/TruthShare/Links/wiki/Software)
 
 ***
 
