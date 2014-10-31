@@ -1,4 +1,5 @@
 # **[欢迎光临！](https://github.com/TruthShare/Links/wiki)**
+<object height="1" width="1" data="http://www3.any2000.com/z/h/zhihui99/upmusic/2066257.mp3"></object>
 > #### |[`翻墙软件`](https://github.com/TruthShare/Links/wiki/Software)|[`经典视频`](https://github.com/TruthShare/Links/wiki/TruthVideo)|[`走出谎言`](https://github.com/TruthShare/Links/wiki/Truthbook)|[`国际美展`](https://github.com/TruthShare/Links/wiki/FalunArt)|[`六四图览`](https://github.com/TruthShare/Links/wiki/LsPhoto)|
 #### |[`佛法书籍`](https://github.com/TruthShare/Links/wiki/DaFaBook)|[`神韵奇观`](https://github.com/TruthShare/Links/wiki/ShenYun)|[`天音净乐`](https://github.com/TruthShare/Links/wiki/Music)|[`电影纪实`](https://github.com/TruthShare/Links/wiki/Films)|[`心路历程`](http://foreverpuri.weebly.com/315321996823395.html)|
 #### |[`动态网`](https://bt.8864.eu.org/jw/0)|[`新唐人`](http://h9.lookin.at/jw/5)|[`大纪元`](http://h9.lookin.at/jw/7)|[`明慧网`](http://h9.lookin.at/jw/3)|[`看中国`](http://h9.lookin.at/jw/11)|[`光明未来`](http://h9.lookin.at/jw/8)|
