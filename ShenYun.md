@@ -3,7 +3,9 @@
 #### 视频下载：[`神韵奇观`](http://pan.baidu.com/s/1sj4U3Kh)（解压密码123）
 #### 部分演员：[`名人专访`](http://tasteoflifemag.com/category/feature)
 #### 网站直连：[`神韵购物`](https://shop.shenyun.com/)
-#### 神韵官网：[http://zh-cn.shenyunperformingarts.org/(需翻墙)](https://github.com/TruthShare/Links/wiki/Software)
+#### 神韵官网（需翻墙）：http://zh-cn.shenyunperformingarts.org/
+#### 神韵专题报道（需翻墙）：http://www.epochtimes.com/gb/nf4830.htm
+#### 神韵专题报道（需翻墙）：http://www.ntdtv.com/xtr/b5/prog668.html/%E7%A5%9E%E9%9F%BB%E6%BC%94%E5%87%BA.html
 
 ***
 
