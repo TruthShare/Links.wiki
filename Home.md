@@ -5,3 +5,5 @@
 #### |[`动态网`](http://fgsoft04.duapp.com/free.php)|[`新唐人`](http://4477.xrv39.com/jw/5)|[`大纪元`](http://4477.xrv39.com/jw/7)|[`明慧网`](http://4477.xrv39.com/jw/3)|[`看中国`](http://4477.xrv39.com/jw/11)|[`光明未来`](http://4477.xrv39.com/jw/8)|
 #### >[`在线电视`](https://github.com/TruthShare/TV/wiki)>[`在线视频`](https://github.com/TruthShare/Links/wiki/online)>[`今日点击`](http://ew.yy88.7535.tk/t-1-1)>[`朋友，我们聊聊……`](https://github.com/TruthShare/Links/wiki/My-friends)
 ![](https://public.dm2302.livefilestore.com/y2pbrEVhjhKXMtfVfOalungSAjz-R5KK3Y-9nB3KH-XCcerklKHPv1E4DbMXlHgwDkYbyVamElHhGetznEjdDcYZqJdF-tCI0FR-o6h3rdTKCg/2_n.jpg)
+
+# 本页短网址一：http://git.io/NNIF  
