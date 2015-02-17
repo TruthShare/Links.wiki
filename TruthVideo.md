@@ -26,14 +26,14 @@
 
 ***
 
-> ## 5.[法轮大法洪传世界](https://www.sendspace.com/file/8ejelf)
+> ## 5.[法轮大法洪传世界](https://www.sendspace.com/file/5bl6od)
 ![](https://public.dm2301.livefilestore.com/y2p6qnfCOenbQVMOY0s0W5r8nqBg91LlN9N-LZR-lDt98ID1LzsPeSeZ86-8IjwUeTaGjLIww5JMwOVgsySXq8XcqnNG_VKnoh21Kyt52iDX2g/psb%20%282%29.png)
 #### 法轮功也称法轮大法，是佛家上乘修炼功法，1992年5月13日由李洪志先生从中国长春传出，以宇宙特性“真、善、忍”为修炼原则，同时包含五套缓慢优美的功法动作。法轮功教人向善，要求修炼者从好人做起，按照“真、善、忍”原则不断提升道德水准，从而获得心灵的净化和身体的健康。
 #### 通过修炼，修炼者还可以逐渐开智开慧，达到洞悉人生和宇宙奥秘的自在境界。因为法轮功具有净化身心的奇效，受到了各国民众的喜爱。至今，法轮功已传遍世界140多个国家和地区，吸引上亿不同族裔的修炼者，获得多国政府3,000多项褒奖、支持议案等。法轮功的主要著作《转法轮》已被翻译成四十种文字，并可以通过明慧网免费下载。
 
 ***
 
-> ## 6.[还原历史：四.二五万人和平上访真相](https://www.sendspace.com/file/nbyxtk)
+> ## 6.[还原历史：四.二五万人和平上访真相](https://www.sendspace.com/file/v3bm0e)
 ![](https://public.dm1.livefilestore.com/y2py6MMMo2Z4hT8YoIUe6nEGiq4p4r18Zprv8t7UOehIsCH8wxHuOMUI8PY55Xp2BY718fY3GsIIDdyw7lDiU3tY6q7v6Iu1jM-h69pMccTYjY/4.jpg)
 #### 一九九九年四月二十五日上访现场，法轮功学员文明安静，警察不用维持秩序，在一旁聊天。当日，在国务院总理的直接关注下，合理解决了天津暴力抓人事件。晚上学员们散去时，地上一片纸屑都没有。
 #### “4·25”和平上访开创了五十多年来中共官方与平民之间通过和平对话解决矛盾的先例。国际媒体对此给予了高度评价。25 日当晚，江泽民强行推翻总理的开明决定，把和平上访污蔑为“围攻中南海”。
