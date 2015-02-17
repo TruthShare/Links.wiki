@@ -1,12 +1,12 @@
 # **真相视频**
-> ## 1.[世纪伪案·惊天骗局：伪火](https://www.sendspace.com/file/iysoaw)
+> ## 1.[世纪伪案·惊天骗局：伪火](https://www.sendspace.com/file/hmsq50)
 ![](https://public.dm1.livefilestore.com/y2pFCnSgeYlYFZGKEw4N5sG-wi51ZsWGkCrwzipXSiKMIK19JqxwgbI5rQ0EfWeaKB3wW34uAMtVQDNi8kYjQBNf8o2uo060pizqSysHEp-Xs8/1.jpg)
 #### 分析2001年天安门自焚事件的影片《伪火》（False Fire） 获获第51届哥伦布国际电影电视节荣誉奖。该片由北美非盈利中文电视台“新唐人”制作。在《伪火》这部影片中，新唐人电视台制作人分析了中国中央电视台自焚报道的漏洞，揭示天安门自焚事件是中国江氏政府为栽赃法轮功、并为镇压法轮功制造借口而炮制的一起伪案。
 ##### [《伪火》（备用下载地址）](https://spideroak.com/share/GUYTG/zsr/m%3A/data/video/False%20fire.mp4)
 
 ***
 
-> ## 2.[澄清谎言：所谓1400例](https://www.sendspace.com/file/i6vsgr)
+> ## 2.[澄清谎言：所谓1400例](https://www.sendspace.com/file/hsz3oh)
 ![]  (https://public.dm1.livefilestore.com/y2phgO61kP7vTI96QcXR8xuNw92Lkf5zmcPA3Pb5sfVZQmF96RhsA4VcTByaA9mPLomBAvDIDDJTzpfBUVOZm2U3ZBPFr-2nDEaxhgj2s7MQ2Q/2.jpg)
 #### 一九九九年七月中共为迫害法轮功，抛出了诬陷法轮功的“1400例”谎言。中共利用对媒体的绝对控制，在全国范围栽赃陷害、移花接木，用种种貌似声情并茂的画面、场景，试图欺骗不明真相的中国人，挑起民众对法轮功的误解和仇恨。那么这1400例到底是怎么来的呢？
 
