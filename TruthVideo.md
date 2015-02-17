@@ -12,13 +12,13 @@
 
 ***
 
-> ## 3.[活摘器官真相纪录片：生死之间](https://www.sendspace.com/file/xt0yty)
+> ## 3.[活摘器官真相纪录片：生死之间](https://www.sendspace.com/file/iqsgod)
 ![](https://public.dm1.livefilestore.com/y2ps3y6-O0oCzXtltIderTPmEKLlKNcGrShmTk9EZZrc3V2a5wc314Q644G7mk_ZteofNV922BjwCs0I5rLLJsaNwrAjs2MKU4Wcdh-r6Yul0o/8.jpg)
 #### 中共践踏人性的尊严，将人类的良知推向了生死之间。王立军的叛逃，引爆中共活摘法轮功学员器官黑幕。
 #### 曾被非法关押的法轮功学员和了解内幕的知情人，向调查员和记者描述一个个令人不寒而栗的场面，对法轮功学员系统并且强制性的检和抽血，被用来建立庞大的人体数据档案，整个系统的运转就像一个冰冷的机器，将一个个鲜活的生命吞噬。而在这个系统中不可或缺的是医生的参与，从体检到化验再到摘取器官，再到移植器官，他们是维护这个系统的关键人物。也许从他们的口中，人们可以得知更深的内幕。`
 
 ***
-> ## 4.[石破惊天——贵州平塘藏字石](https://www.sendspace.com/file/p9jp5z)
+> ## 4.[石破惊天——贵州平塘藏字石](https://www.sendspace.com/file/659c27)
  ![](https://public.dm1.livefilestore.com/y2py0Nn2aHOZnZhdy6w9id3ufCNqWq1N0JJDTmaa211Uv5dZBg9jm7JtPVo6K8g1eomQDDWGn6d5QTzjbDszDDd_Xj1N2HTD7dWPRFNcydNkfY/3.jpg)
 #### 2002年6月在贵州省平塘掌布乡发现藏字神石，石壁上凸显一排字迹，可清晰地辨识有6个大字“中国共产党亡”，字在石壁高1.52米至1.8米之间，字体大小相当，分布均匀，这便是震惊世界的世界地质奇观：藏字石。 
 #### “藏字石”经过地质专家的考察、鉴定，又有中共官方高层笔杆的定调，迅速引起中国各大媒体的广泛关注，并且标准的报导为：凸显“中国共产党”5个大字。当地地方官则妙用此石打红色“救星石”品牌，开发旅游致富之路。但就在地方官员决定要创建这个红色旅游景区的当晚，无风无雨，在通往“救星石”的山间小路上，路边一棵4人难围有500年树龄的古枫树突然轰然断裂倒下…… 
