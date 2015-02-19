@@ -7,4 +7,4 @@
 #### [长篇小说《出尘》](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E5%B0%8F%E8%AF%B4/%E9%95%BF%E7%AF%87%E5%B0%8F%E8%AF%B4%E3%80%8A%E5%87%BA%E5%B0%98%E3%80%8B%EF%BC%88%E9%99%84%E7%85%A7%E7%89%87%EF%BC%89.rar)|[正见小说集](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E5%B0%8F%E8%AF%B4/%E6%AD%A3%E8%A7%81%E5%B0%8F%E8%AF%B4%E9%9B%86.chm)|[雪做的燕子](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E5%B0%8F%E8%AF%B4/%E9%9B%AA%E5%81%9A%E7%9A%84%E7%87%95%E5%AD%90.chm)|
 ### 修炼故事
 #### [同化法光](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E4%BF%AE%E7%82%BC/%E5%90%8C%E5%8C%96%E6%B3%95%E5%85%89.swf)|[清宛](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E4%BF%AE%E7%82%BC/%E6%B8%85%E5%AE%9B.swf)|[密勒日巴佛修炼故事](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E4%BF%AE%E7%82%BC/%E5%AF%86%E5%8B%92%E6%97%A5%E5%B7%B4%E4%BD%9B%E4%BF%AE%E7%82%BC%E6%95%85%E4%BA%8B.chm)|
-#### 更多电子书请登录"正见网""明慧网"下载。
+#### `更多电子书请登录"正见网"、"明慧网"下载。`
