@@ -1,3 +1,9 @@
 # 电子图书
 ### 真相破迷
 #### [风雨天地行](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E6%AD%A3%E8%A7%81/%E9%A3%8E%E9%9B%A8%E5%A4%A9%E5%9C%B0%E8%A1%8C.CHM)|[揭开史前文明的面纱](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E6%AD%A3%E8%A7%81/%E6%8F%AD%E5%BC%80%E5%8F%B2%E5%89%8D%E6%96%87%E6%98%8E%E7%9A%84%E9%9D%A2%E7%BA%B1.chm)|[轮回转世纪实故事](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E6%AD%A3%E8%A7%81/%E8%BD%AE%E5%9B%9E%E8%BD%AC%E4%B8%96%E7%BA%AA%E5%AE%9E%E6%95%85%E4%BA%8B.CHM)|[轮回转世纪实故事（更新版）](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E6%AD%A3%E8%A7%81/%E8%BD%AE%E5%9B%9E%E7%BA%AA%E5%AE%9E%E6%95%85%E4%BA%8B%EF%BC%88%E6%9B%B4%E6%96%B0%E7%89%88%EF%BC%89.chm)|
+### 神传文化
+#### [中华传统文化故事集](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E6%96%87%E5%8C%96/%E4%B8%AD%E5%8D%8E%E4%BC%A0%E7%BB%9F%E6%96%87%E5%8C%96%E6%95%85%E4%BA%8B%E9%9B%86.CHM)|
+### 小说纪实
+#### [长篇小说《出尘》](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E5%B0%8F%E8%AF%B4/%E9%95%BF%E7%AF%87%E5%B0%8F%E8%AF%B4%E3%80%8A%E5%87%BA%E5%B0%98%E3%80%8B%EF%BC%88%E9%99%84%E7%85%A7%E7%89%87%EF%BC%89.rar)|
+### 修炼故事
+#### [同化法光](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E4%BF%AE%E7%82%BC/%E5%90%8C%E5%8C%96%E6%B3%95%E5%85%89.swf)|[清宛](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E4%BF%AE%E7%82%BC/%E6%B8%85%E5%AE%9B.swf)|
