@@ -63,7 +63,7 @@
 ***
 
 > ## 10.大型历史纪录片：九评共产党
-### [`第1、2集`](https://www.sendspace.com/file/egsxs4)|[`第3、4集`](https://www.sendspace.com/file/wxv1w9)|[`第5、6集`](https://www.sendspace.com/file/dceqic)|[`第7、8集`](https://www.sendspace.com/file/6vrvwp)|[`第9集`](https://www.sendspace.com/file/i0nylr)
+### [`第1、2集`](http://jzx42502.duapp.com/9p-mp4.php)|[`第3、4集`](http://jzx42502.duapp.com/9p-mp4.php)|[`第5、6集`](http://jzx42502.duapp.com/9p-mp4.php)|[`第7、8集`](http://jzx42502.duapp.com/9p-mp4.php)|[`第9集`](http://jzx42502.duapp.com/9p-mp4.php)
 ![](https://public.dm1.livefilestore.com/y2pW7j4v7J4l53PGQQ3HirZUBzFDPg8koJ2VknUwI51IyRmJpnrYoUHx_hMjpqtEzZvLSvle8JdGkQ7hQk0-lz4TC5Nzv_pmmXuBUHnVb57BRc/7.jpg)
 #### 大纪元社论《九评共产党》自2004年推出以来，迅速传遍全世界，在大陆引发了势不可挡的退党大潮。《九评》被中共列为第一禁书, 这是一本全面解读分析共产党的奇书﹗中共尽管多次下达严禁九评内部文件﹐ 但一直不敢提《九评》二字。《九评共产党》，给为祸人间一个多世纪的国际共产主义运动，特别是中国共产党盖棺论定。这是一本必将影响世界的，也是每个国人必读的著作。
 #### 这里告诉大家：《九评共产党》决不是政治宣传！他完整再现了中共对中国人民近百年的欺骗、奴役和屠杀，深刻反思了中共给中国带来的深重灾难，从各个角度揭露了中共十恶俱全的邪灵本质。共产邪灵肆虐中华，摧毁了中华古国重德向善的传统道德，强制灌输暴力血腥的革命理论，使得国人良知难现，中华大地假、恶、斗横行，正在将整个民族推向地狱的边缘。只有全民深刻反思自己，从内心深处摆脱共产邪灵的控制，中华民族才会有美好的未来。通读《九评》，肃清思想中的共产邪灵的流毒，恢复善良的本性；声明三退，抹去兽印，同时也是您在选择自救之路！
