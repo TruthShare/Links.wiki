@@ -5,4 +5,4 @@
 #### >[`自由网门`](https://github.com/ogate/url/blob/master/README.md)>[`聚缘代理`](https://github.com/juyuange/jyg/wiki/jygproxy)>[`在线视频`](https://github.com/TruthShare/Links/wiki/online)>[`朋友，我们聊聊……`](https://github.com/TruthShare/Links/wiki/My-friends)
 ![](https://public.dm2302.livefilestore.com/y2pbrEVhjhKXMtfVfOalungSAjz-R5KK3Y-9nB3KH-XCcerklKHPv1E4DbMXlHgwDkYbyVamElHhGetznEjdDcYZqJdF-tCI0FR-o6h3rdTKCg/2_n.jpg)
 
-#### 本页短网址：[https://git.io/NNIF](https://git.io/NNIF)或[http://is.gd/vKvdVL](http://is.gd/vKvdVL)
+#### 本页短网址：[https://git.io/NNIF](https://git.io/NNIF)或[https://is.gd/vKvdVL](http://is.gd/vKvdVL)
