@@ -1,7 +1,7 @@
 # **真·善·忍国际美展**
 
 ![](https://public-dm2305.files.1drv.com/y3p0-zMq2Nuz_0-4itzJyHwyTS9O2E1ru1q_MWInAdSKewIqyFDzNFkybs4DwjTJEMCbGpxKDu5npwgKnfnC1Q_5fTTm_5Lsw2jCvEctTHtviU/t1_Fulfilling_Vows.jpg?psid=1)
-作品《誓约》
+`作品《誓约》`
 ***
 ![](https://public.dm1.livefilestore.com/y2pKJvkKc4T0roteOCh9M2I2k2A9VsijY9vLZR7jCZRhM-iXkaL4I9mhqlJwxC6sDBBMyljqYkv1TfaC5pvyKfms8B6tUYPS27-y8q_xyFtc2Q/捕获%201.PNG)
 ### **电子书：**[`真·善·忍国际美展`](https://spideroak.com/share/GUYTG/zsr/m%3A/data/book/%E6%AD%A3%E8%A7%81/%E7%9C%9F%C2%B7%E5%96%84%C2%B7%E5%BF%8D%E5%9B%BD%E9%99%85%E7%BE%8E%E5%B1%95.chm)
