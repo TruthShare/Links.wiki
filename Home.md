@@ -5,4 +5,4 @@
 #### _提示：如果本页面被微信屏蔽，可点击右上角"Pages"下方的子页面获取_
 ![](https://public.dm2302.livefilestore.com/y2pbrEVhjhKXMtfVfOalungSAjz-R5KK3Y-9nB3KH-XCcerklKHPv1E4DbMXlHgwDkYbyVamElHhGetznEjdDcYZqJdF-tCI0FR-o6h3rdTKCg/2_n.jpg)
 
-#### 本页短网址①[https://git.io/NNIF](https://git.io/NNIF) ②[https://is.gd/vKvdVL](https://is.gd/vKvdVL)
+#### 永久短网址：[https://git.io/NNIF](https://git.io/NNIF)
