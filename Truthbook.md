@@ -1,4 +1,4 @@
-## **☞真相窗口**
+## **☞[真相窗口](https://github.com/TruthShare/Links/wiki)**
 ## 调查录音
 ##### [`调查录音：薄熙来说：江主席下的命令（活体摘除法轮功学员器官）`](https://storage.live.com/items/6E4DD69B11AA9B18!237?.mp3)
 ##### [`调查录音：李长春说：“周永康具体管这个事（活摘器官），他知道。”`](https://storage.live.com/items/6E4DD69B11AA9B18!239?.mp3)
