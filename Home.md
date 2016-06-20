@@ -5,6 +5,6 @@
 # 网页☞|[`聚缘代理`](https://github.com/juyuange/jyg/wiki/jygproxy)|[`移动分享`](https://github.com/htcc/m)|[`镜像访问`](https://github.com/bannedbook/fanqiang/wiki)|
 # 软件☞|[`自由之门`](https://git.io/fgp)|[`无界浏览`](https://git.io/HNvvvQ)|[`手机翻墙`](https://git.io/2S1IBQ)|
 #### _提示：如果本页面被微信屏蔽，可点击右上角"Pages"下方的子页面获取_
-![](https://public.dm2302.livefilestore.com/y2pbrEVhjhKXMtfVfOalungSAjz-R5KK3Y-9nB3KH-XCcerklKHPv1E4DbMXlHgwDkYbyVamElHhGetznEjdDcYZqJdF-tCI0FR-o6h3rdTKCg/2_n.jpg)
+![](https://camo.githubusercontent.com/4bca7aed35202c7abdb94373e99397f085384ba3/68747470733a2f2f7075626c69632e646d323330322e6c69766566696c6573746f72652e636f6d2f79327062724556686a684b584d746656664f616c756e6753416a7a2d52354b4b33592d396e42334b482d58436365726b6c4b48507631453444624d586c486777446b59627956616d456c48684765747a6e456a644463595a714a64462d7443493046522d6f3668337264544b43672f325f6e2e6a7067)
 
 #### 本页短网址：[https://git.io/NNIF](https://git.io/NNIF)
