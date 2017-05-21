@@ -1,5 +1,5 @@
 # **欢迎光临！**
-####提示：如果以下链接微信环境下打不开，可点击微信右上角在浏览器打开
+### 提示：如果以下链接微信环境下打不开，请使用浏览器。
 ***
 # 网页☞|[`动态网门`](http://yuna.azureedge.net/?name=c816712&from=gootruth&tag=E)|[`一键翻墙`](https://github.com/zhen99425/free/blob/master/README.md?weix1)|[`谷歌代理`](https://github.com/comeforu2012/truth/wiki/ChromePlus?weix1)|
 # 网页☞|[`聚缘代理`](https://github.com/juyuange/jyg/wiki/jygproxy?weix1)|[`移动分享`](https://github.com/htcc/m?weix1)|[`镜像访问`](https://github.com/bannedbook/fanqiang/wiki?weix1)|
