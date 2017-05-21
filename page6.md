@@ -1,7 +1,7 @@
 # **欢迎光临！**
 ### 提示：如果以下链接微信环境下打不开，请使用浏览器。
 ***
-# 网页☞|[`动态网门`](http://yuna.azureedge.net/?name=c816712&from=gootruth&tag=E)|[`一键翻墙`](https://github.com/zhen99425/free/blob/master/README.md?weix1)|[`谷歌代理`](https://github.com/comeforu2012/truth/wiki/ChromePlus?weix1)|
+# 网页☞|[`动态网门`](http://yuna.azureedge.net/?name=c816712&from=gootruth&tag=E1)|[`一键翻墙`](https://github.com/zhen99425/free/blob/master/README.md?weix1)|[`谷歌代理`](https://github.com/comeforu2012/truth/wiki/ChromePlus?weix1)|
 # 网页☞|[`聚缘代理`](https://github.com/juyuange/jyg/wiki/jygproxy?weix1)|[`移动分享`](https://github.com/htcc/m?weix1)|[`镜像访问`](https://github.com/bannedbook/fanqiang/wiki?weix1)|
 # 软件☞|[`自由之门`](https://raw.githubusercontent.com/freegate-release/website/gh-pages/files/fgp.zip?weix1)|[`无界浏览`](https://raw.githubusercontent.com/jjliu102/u/u/u.zip?weix1)|[`手机翻墙`](https://raw.githubusercontent.com/jjliu102/m/m/um.apk?weix1)|
 #### _提示：如果本页面被微信屏蔽，可点击右上角"Pages"下方的子页面获取_
